@@ -27,7 +27,7 @@ H5.  **Criação da Conta:**
     *   Se não houver conta existente com os mesmos dados, o aplicativo deve criar a nova conta.
 
 
-H6.  **Visualização do Status:**
+H6.  **Visualização do Status do Login:**
     *   O aplicativo deve fornecer um indicativo visual do status da criação do login (ex: barra de progresso, mensagem de "Processando...").
     * Após o sucesso, o aplicativo deve dar a opção do usuário prosseguir para a tela de "detalhamento do processo", caso contrario, deve permanecer na tela atual e indicar o erro.
 
