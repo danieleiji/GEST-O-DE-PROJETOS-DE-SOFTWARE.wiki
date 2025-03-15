@@ -13,8 +13,7 @@ H2.  **Formulário de Cadastro:**
         *   Nome completo (campo de texto).
         *   CPF (campo de texto com validação de formato).
         *   E-mail (campo de texto com validação de formato).
-   * Todos os campos devem ser marcados com um "*" para indicar que são obrigatórios.
-   * O Botão "Criar Login" deve estar visível.
+
 
 H3.  **Validação dos Dados:**
     *   O aplicativo deve validar se todos os campos obrigatórios foram preenchidos.
