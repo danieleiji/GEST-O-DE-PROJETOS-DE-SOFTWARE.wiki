@@ -2,14 +2,14 @@
 **História de Usuário:**
 
 **H1: Inserção de Dados Pessoais para Plano Personalizado**
-## Prioridade: Alta
+Prioridade: Alta
 
 **Como** usuário final,
 **Quero** inserir meus dados pessoais (peso, altura, condições de saúde, objetivos),
 **Para que** o aplicativo possa gerar um plano personalizado de dieta e exercícios adequado ao meu perfil.
 
 **H2: Acesso e Validação de Resultados por Profissionais da Saúde**
-## Prioridade:  (Não especificada, sugiro definir - Alta, Média, Baixa)
+Prioridade:  (Não especificada, sugiro definir - Alta, Média, Baixa)
 
 **Como** profissional da saúde,
 **Quero** acessar os resultados enviados aos usuários finais e verificar sua precisão,
