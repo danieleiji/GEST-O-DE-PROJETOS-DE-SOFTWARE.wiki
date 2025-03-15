@@ -1,110 +1,100 @@
 # 1 História do usuário
-**História de Usuário 1:**
+# Épico: Onboarding e Personalização de Planos FitAI
 
-   Como um novo usuário, quero criar uma conta no FitAI fornecendo minhas informações (nome completo, CPF e e-mail), para que eu possa acessar os serviços personalizados de dieta e exercícios do aplicativo.
+## Funcionalidade: Criação de Conta (História de Usuário 1)
+  **Prioridade:** Alta
 
-**Critérios de Aceitação:**
+  **Cenário:** Criação de conta com sucesso
 
-H1.  **Solicitação de Cadastro:**
-    *   O aplicativo deve apresentar uma opção clara e visível para iniciar o processo de criação de conta (ex: botão "Cadastre-se").
+    **Dado** que o usuário é novo no aplicativo FitAI
+    **E** está na tela de início
+    **Quando** o usuário seleciona a opção "Cadastre-se"
+    **Então** o aplicativo exibe um formulário solicitando:
+      *  Nome completo
+      *  CPF (com validação de formato)
+      *  E-mail (com validação de formato)
+    **E** o usuário preenche todos os campos corretamente
+    **E** o usuário clica em "Criar Conta"
+    **Então** o aplicativo verifica se já existe uma conta com o mesmo CPF ou e-mail
+    **E** se não houver conta existente
+    **Então** o aplicativo cria a nova conta
+    **E** exibe uma mensagem de sucesso
+    **E** oferece ao usuário prosseguir para "detalhamento do processo"
+    **E** se o usuário clicar em prosseguir
+    **Então** ele será direcionado para tela de detalhamento
 
-H2.  **Formulário de Cadastro:**
-    *   O aplicativo deve exibir um formulário solicitando as seguintes informações:
-        *   Nome completo (campo de texto).
-        *   CPF (campo de texto com validação de formato).
-        *   E-mail (campo de texto com validação de formato).
+  **Cenário:** Criação de conta com dados inválidos
 
+    **Dado** que o usuário está na tela de cadastro
+    **Quando** o usuário preenche o formulário com dados inválidos (ex: CPF inválido, e-mail sem "@")
+    **E** clica em "Criar Conta"
+    **Então** o aplicativo exibe mensagens de erro para os campos inválidos
+    **E** a conta não é criada
+    **E** permanece na tela de cadastro
 
-H3.  **Validação dos Dados:**
-    *   O aplicativo deve validar se todos os campos obrigatórios foram preenchidos.
-    *   O aplicativo deve validar o formato do CPF (ex: 11 dígitos numéricos).
-    *   O aplicativo deve validar o formato do e-mail (ex: presença de "@" e ".").
+   **Cenário:** Criação de conta com CPF ou e-mail já existente
 
-H4.  **Verificação de Login Existente:**
-    *   Após o envio dos dados, o aplicativo deve verificar se já existe uma conta com o mesmo CPF ou e-mail.
-
-H5.  **Criação da Conta:**
-    *   Se não houver conta existente com os mesmos dados, o aplicativo deve criar a nova conta.
-
-
-H6.  **Visualização do Status do Login:**
-    *   O aplicativo deve fornecer um indicativo visual do status da criação do login (ex: barra de progresso, mensagem de "Processando...").
-    * Após o sucesso, o aplicativo deve dar a opção do usuário prosseguir para a tela de "detalhamento do processo", caso contrario, deve permanecer na tela atual e indicar o erro.
-
-## História de Usuário 2: Entrada de dados de peso, altura e objetivo
-
-**Como um novo usuário**, quero inserir meu peso, altura e objetivo (como emagrecimento, ganho de massa muscular ou manutenção), para que o aplicativo possa fornecer recomendações personalizadas de dieta e treino com base nas minhas informações físicas e metas.
-
-### Critérios de Aceitação:
-
-- **H1. Tela de Inserção de Dados:** 
-  - O aplicativo deve apresentar uma tela clara para que o usuário insira seus dados de peso, altura e objetivo.
-  
-- **H2. Campos de Dados:** 
-  - O formulário deve ter os seguintes campos:
-    - Peso (campo numérico).
-    - Altura (campo numérico).
-    - Objetivo (campo de seleção, com opções como "Emagrecimento", "Ganho de Massa Muscular", "Manutenção").
-  
-- **H3. Validação de Dados:** 
-  - O aplicativo deve validar se os campos de peso e altura são preenchidos com números válidos (peso em quilos e altura em metros).
-  - O aplicativo deve validar se o objetivo foi selecionado.
-
-- **H4. Armazenamento dos Dados:** 
-  - Após o preenchimento correto e a validação dos dados, o aplicativo deve armazenar as informações inseridas no perfil do usuário.
+    **Dado** que o usuário está na tela de cadastro
+    **Quando** o usuário preenche o formulário com um CPF ou e-mail já cadastrado
+    **E** clica em "Criar Conta"
+    **Então** o aplicativo verifica a existência da conta
+    **E** exibe uma mensagem informando que o CPF ou e-mail já está em uso
+    **E** a conta não é criada
+    **E** permanece na tela atual
 
 
----
+## Funcionalidade: Inserção de Dados Físicos e Objetivo (História de Usuário 2)
+  **Prioridade:** Alta
 
-## História de Usuário 3: Geração dos planos de dieta
+  **Cenário:** Inserção de dados com sucesso
 
-**Como um usuário registrado**, quero que o aplicativo gere um plano de dieta baseado nos dados inseridos (peso, altura, objetivo), para que eu tenha um acompanhamento personalizado para atingir minha meta.
+    **Dado** que o usuário está logado no aplicativo
+    **E** acessa a tela de perfil ou configuração inicial
+    **Quando** o usuário preenche os campos:
+      *  Peso (em kg, com validação numérica)
+      *  Altura (em metros, com validação numérica)
+      *  Objetivo (selecionando uma opção entre "Emagrecimento", "Ganho de Massa Muscular", "Manutenção")
+    **E** clica em "Salvar"
+    **Então** o aplicativo valida os dados
+    **E** armazena as informações no perfil do usuário
+    **E** exibe uma mensagem de confirmação
 
-### Critérios de Aceitação:
+  **Cenário:** Inserção de dados com campos inválidos
 
-- **H1. Geração Automática de Plano:** 
-  - O aplicativo deve gerar automaticamente um plano de dieta com base nas informações de peso, altura e objetivo fornecidas pelo usuário.
+    **Dado** que o usuário está na tela de inserção de dados
+    **Quando** o usuário deixa campos em branco ou insere valores inválidos (ex: texto no campo de peso)
+    **E** clica em "Salvar"
+    **Então** o aplicativo exibe mensagens de erro para os campos inválidos
+    **E** os dados não são salvos
 
-- **H2. Exibição do Plano:** 
-  - O aplicativo deve apresentar o plano de dieta detalhado com as seguintes informações:
-    - Quantidade de calorias diárias recomendadas.
-    - Divisão entre os macronutrientes (proteínas, carboidratos e gorduras).
-    - Exemplos de refeições para cada dia.
+## Funcionalidade: Geração de Plano de Dieta (História de Usuário 3)
+   **Prioridade:** Alta
 
-- **H3. Personalização do Plano:** 
-  - O plano de dieta gerado deve ser ajustado com base no objetivo do usuário (ex: dieta de emagrecimento terá uma redução calórica, dieta de ganho de massa terá um aumento de calorias).
+  **Cenário:** Geração de plano de dieta
 
----
+    **Dado** que o usuário inseriu seus dados (peso, altura, objetivo)
+    **Quando** o usuário acessa a seção de "Dieta" ou equivalente
+    **Então** o aplicativo gera automaticamente um plano de dieta personalizado, mostrando:
+      *  Quantidade de calorias diárias recomendadas
+      *  Divisão de macronutrientes (proteínas, carboidratos, gorduras)
+      *  Exemplos de refeições para cada dia, ajustadas ao objetivo do usuário
 
-## História de Usuário 4: Verificação de resultados pelo profissional de saúde
+## Funcionalidade: Verificação de Resultados por Profissional (História de Usuário 4)
+  **Prioridade:** Média
 
-**Como um profissional de saúde**, quero acessar os dados do usuário, incluindo peso, altura, objetivo e progresso nas dietas e treinos, para monitorar e ajustar o plano de saúde do paciente conforme necessário.
+  **Cenário:** Acesso e análise de dados do paciente
 
-### Critérios de Aceitação:
-
-- **H1. Acesso ao Perfil do Paciente:** 
-  - O aplicativo deve permitir que o profissional de saúde acesse os perfis dos usuários que estão sob seu acompanhamento.
-
-- **H2. Visualização dos Dados:** 
-  - O profissional de saúde deve visualizar os seguintes dados no perfil do paciente:
-    - Peso, altura e objetivo do paciente.
-    - Histórico de progresso de peso e medidas (caso o usuário tenha registrado regularmente).
-    - Planos de dieta e exercícios gerados pelo aplicativo.
-    - Ajustes feitos pelo paciente no plano de dieta ou treino.
-
-- **H3. Análise de Resultados:** 
-  - O profissional de saúde deve ser capaz de ver gráficos e comparações de dados para avaliar o progresso do paciente (ex: gráfico de evolução de peso, calorias ingeridas versus queimadas).
-
-- **H4. Ajuste de Plano:** 
-  - O profissional deve poder sugerir alterações no plano de dieta ou treino diretamente pelo aplicativo, que poderão ser visualizadas e aceitas pelo paciente.
-
-- **H5. Notificação de Alterações:** 
-  - O aplicativo deve notificar o paciente sempre que uma alteração no plano for sugerida ou realizada pelo profissional de saúde.
-
-
-
-
-
+    **Dado** que o profissional de saúde está logado no aplicativo com credenciais válidas
+    **E** o paciente está sob seu acompanhamento
+    **Quando** o profissional seleciona o perfil do paciente
+    **Então** o aplicativo exibe:
+      *  Dados do paciente (peso, altura, objetivo)
+      *  Histórico de progresso (se houver)
+      *  Planos de dieta e treino gerados
+      *  Ajustes feitos pelo paciente
+    **E** o profissional pode visualizar gráficos de evolução
+    **E** Se houver necessidade, sugere alterações ao plano, via interface.
+    **E** o sistema Notifica o paciente da sugestão.
 # 1.1 Modelo de Processo As Is
 ![{AE590B9B-AE38-4B3E-A3EC-39506E13DE89}](https://github.com/user-attachments/assets/4487b1bf-ac31-433e-8317-fb4d91475356)
 ![{1E7ABC85-EE87-41B8-9050-29DA3D157A1E}](https://github.com/user-attachments/assets/cc59dc2f-832d-4c8a-bdd1-d60919ab6ba5)
