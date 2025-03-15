@@ -1,24 +1,20 @@
 # 1 História do usuário
 **História de Usuário:**
 
-*   Como um novo usuário, quero criar uma conta no FitAI fornecendo minhas informações (nome completo, CPF e e-mail), para que eu possa acessar os serviços personalizados de dieta e exercícios do aplicativo.
+# H1: Inserção de Dados Pessoais para Plano Personalizado
+## Prioridade: Alta
 
-**Critérios de Aceitação:**
-
-1.  **Solicitação de Cadastro:**
-    *   O aplicativo deve apresentar uma opção clara e visível para iniciar o processo de criação de conta (ex: botão "Cadastre-se").
-
-2.  **Formulário de Cadastro:**
-    *   O aplicativo deve exibir um formulário solicitando as seguintes informações:
-        *   Nome completo (campo de texto).
-        *   CPF (campo de texto com validação de formato).
-        *   E-mail (campo de texto com validação de formato).
-3.  **Validação dos Dados:**
-    *   O aplicativo deve validar se todos os campos obrigatórios foram preenchidos.
-    *   O aplicativo deve validar o formato do CPF (ex: 11 dígitos numéricos).
-    *   O aplicativo deve validar o formato do e-mail (ex: presença de "@" e ".").
+**Como** usuário final,
+**Quero** inserir meus dados pessoais (peso, altura, condições de saúde, objetivos),
+**Para que** o aplicativo possa gerar um plano personalizado de dieta e exercícios adequado ao meu perfil.
 
 
+# H2: Acesso e Validação de Resultados por Profissionais da Saúde
+## Prioridade:  (Não especificada, sugiro definir - Alta, Média, Baixa)
+
+**Como** profissional da saúde,
+**Quero** acessar os resultados enviados aos usuários finais e verificar sua precisão,
+**Para que**  possa informar correções, se necessário, e aprimorar a assertividade do sistema.
 # 1.1 Modelo de Processo As Is
 ![{AE590B9B-AE38-4B3E-A3EC-39506E13DE89}](https://github.com/user-attachments/assets/4487b1bf-ac31-433e-8317-fb4d91475356)
 ![{1E7ABC85-EE87-41B8-9050-29DA3D157A1E}](https://github.com/user-attachments/assets/cc59dc2f-832d-4c8a-bdd1-d60919ab6ba5)
