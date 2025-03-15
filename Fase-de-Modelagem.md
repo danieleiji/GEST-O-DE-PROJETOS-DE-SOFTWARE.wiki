@@ -23,3 +23,6 @@ Prioridade:  (Não especificada, sugiro definir - Alta, Média, Baixa)
 
 # 1.2 Modelo de Processo To Be
 ![{F2F9D8BA-8735-4693-B254-D20ED5BDF220}](https://github.com/user-attachments/assets/0ade8229-2e35-4654-abb2-2339153f52eb)
+
+# 1.3 Diagrama de Casos de uso
+![Diagramacaso drawio](https://github.com/user-attachments/assets/cf05a1d0-a4c6-4741-ac8e-ba219a38dd39)
