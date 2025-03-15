@@ -53,8 +53,6 @@ H6.  **Visualização do Status do Login:**
 - **H4. Armazenamento dos Dados:** 
   - Após o preenchimento correto e a validação dos dados, o aplicativo deve armazenar as informações inseridas no perfil do usuário.
 
-- **H5. Feedback ao Usuário:** 
-  - O aplicativo deve exibir uma mensagem de sucesso, informando que os dados foram salvos com sucesso e que as recomendações de dieta e treino serão ajustadas com base nas informações fornecidas.
 
 ---
 
@@ -75,12 +73,6 @@ H6.  **Visualização do Status do Login:**
 
 - **H3. Personalização do Plano:** 
   - O plano de dieta gerado deve ser ajustado com base no objetivo do usuário (ex: dieta de emagrecimento terá uma redução calórica, dieta de ganho de massa terá um aumento de calorias).
-
-- **H4. Alteração Manual:** 
-  - O usuário deve ter a opção de ajustar manualmente o plano de dieta, como trocar alimentos ou ajustar as porções, com base em preferências pessoais.
-
-- **H5. Notificação de Conclusão:** 
-  - O aplicativo deve notificar o usuário quando o plano de dieta estiver pronto e disponibilizar a opção de visualização.
 
 ---
 
