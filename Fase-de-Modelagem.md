@@ -1,10 +1,26 @@
 # 1 História do usuário
-*   **História de Usuário :**
-    *   Como usuário iniciante, quero inserir minhas informações pessoais (idade, peso, altura, objetivos de saúde e restrições alimentares) de forma fácil e intuitiva, para que o aplicativo possa gerar um plano de dieta e exercícios personalizado para mim.
-    *   **Critérios de Aceitação:**
-        *   O formulário de entrada de dados deve ser claro e com campos obrigatórios bem definidos.
-        *   O aplicativo deve validar os dados inseridos (ex: verificar se a idade é um número válido).
-        *   O aplicativo deve fornecer feedback ao usuário sobre o sucesso ou falha no envio dos dados.
+**História de Usuário:**
+
+*   Como um novo usuário, quero criar uma conta no FitAI fornecendo minhas informações (nome completo, CPF e e-mail), para que eu possa acessar os serviços personalizados de dieta e exercícios do aplicativo.
+
+**Critérios de Aceitação:**
+
+1.  **Solicitação de Cadastro:**
+    *   O aplicativo deve apresentar uma opção clara e visível para iniciar o processo de criação de conta (ex: botão "Cadastre-se").
+
+2.  **Formulário de Cadastro:**
+    *   O aplicativo deve exibir um formulário solicitando as seguintes informações:
+        *   Nome completo (campo de texto).
+        *   CPF (campo de texto com validação de formato).
+        *   E-mail (campo de texto com validação de formato).
+   * Todos os campos devem ser marcados com um "*" para indicar que são obrigatórios.
+   * O Botão "Criar Login" deve estar visível.
+
+3.  **Validação dos Dados:**
+    *   O aplicativo deve validar se todos os campos obrigatórios foram preenchidos.
+    *   O aplicativo deve validar o formato do CPF (ex: 11 dígitos numéricos).
+    *   O aplicativo deve validar o formato do e-mail (ex: presença de "@" e ".").
+
 
 # 1.1 Modelo de Processo As Is
 ![{AE590B9B-AE38-4B3E-A3EC-39506E13DE89}](https://github.com/user-attachments/assets/4487b1bf-ac31-433e-8317-fb4d91475356)
