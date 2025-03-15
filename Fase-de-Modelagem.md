@@ -1,19 +1,38 @@
 # 1 História do usuário
 **História de Usuário:**
 
-**H1: Inserção de Dados Pessoais para Plano Personalizado**
-Prioridade: Alta
+   Como um novo usuário, quero criar uma conta no FitAI fornecendo minhas informações (nome completo, CPF e e-mail), para que eu possa acessar os serviços personalizados de dieta e exercícios do aplicativo.
 
-**Como** usuário final,
-**Quero** inserir meus dados pessoais (peso, altura, condições de saúde, objetivos),
-**Para que** o aplicativo possa gerar um plano personalizado de dieta e exercícios adequado ao meu perfil.
+**Critérios de Aceitação:**
 
-**H2: Acesso e Validação de Resultados por Profissionais da Saúde**
-Prioridade:  (Não especificada, sugiro definir - Alta, Média, Baixa)
+H1.  **Solicitação de Cadastro:**
+    *   O aplicativo deve apresentar uma opção clara e visível para iniciar o processo de criação de conta (ex: botão "Cadastre-se").
 
-**Como** profissional da saúde,
-**Quero** acessar os resultados enviados aos usuários finais e verificar sua precisão,
-**Para que**  possa informar correções, se necessário, e aprimorar a assertividade do sistema.
+H2.  **Formulário de Cadastro:**
+    *   O aplicativo deve exibir um formulário solicitando as seguintes informações:
+        *   Nome completo (campo de texto).
+        *   CPF (campo de texto com validação de formato).
+        *   E-mail (campo de texto com validação de formato).
+   * Todos os campos devem ser marcados com um "*" para indicar que são obrigatórios.
+   * O Botão "Criar Login" deve estar visível.
+
+H3.  **Validação dos Dados:**
+    *   O aplicativo deve validar se todos os campos obrigatórios foram preenchidos.
+    *   O aplicativo deve validar o formato do CPF (ex: 11 dígitos numéricos).
+    *   O aplicativo deve validar o formato do e-mail (ex: presença de "@" e ".").
+
+H4.  **Verificação de Login Existente:**
+    *   Após o envio dos dados, o aplicativo deve verificar se já existe uma conta com o mesmo CPF ou e-mail.
+
+H5.  **Criação da Conta:**
+    *   Se não houver conta existente com os mesmos dados, o aplicativo deve criar a nova conta.
+
+
+H6.  **Visualização do Status:**
+    *   O aplicativo deve fornecer um indicativo visual do status da criação do login (ex: barra de progresso, mensagem de "Processando...").
+    * Após o sucesso, o aplicativo deve dar a opção do usuário prosseguir para a tela de "detalhamento do processo", caso contrario, deve permanecer na tela atual e indicar o erro.
+
+
 
 
 # 1.1 Modelo de Processo As Is
