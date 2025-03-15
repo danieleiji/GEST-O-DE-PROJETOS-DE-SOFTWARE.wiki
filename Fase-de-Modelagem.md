@@ -1,20 +1,21 @@
 # 1 História do usuário
 **História de Usuário:**
 
-# H1: Inserção de Dados Pessoais para Plano Personalizado
+**H1: Inserção de Dados Pessoais para Plano Personalizado**
 ## Prioridade: Alta
 
 **Como** usuário final,
 **Quero** inserir meus dados pessoais (peso, altura, condições de saúde, objetivos),
 **Para que** o aplicativo possa gerar um plano personalizado de dieta e exercícios adequado ao meu perfil.
 
-
-# H2: Acesso e Validação de Resultados por Profissionais da Saúde
+**H2: Acesso e Validação de Resultados por Profissionais da Saúde**
 ## Prioridade:  (Não especificada, sugiro definir - Alta, Média, Baixa)
 
 **Como** profissional da saúde,
 **Quero** acessar os resultados enviados aos usuários finais e verificar sua precisão,
 **Para que**  possa informar correções, se necessário, e aprimorar a assertividade do sistema.
+
+
 # 1.1 Modelo de Processo As Is
 ![{AE590B9B-AE38-4B3E-A3EC-39506E13DE89}](https://github.com/user-attachments/assets/4487b1bf-ac31-433e-8317-fb4d91475356)
 ![{1E7ABC85-EE87-41B8-9050-29DA3D157A1E}](https://github.com/user-attachments/assets/cc59dc2f-832d-4c8a-bdd1-d60919ab6ba5)
