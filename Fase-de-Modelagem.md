@@ -81,7 +81,7 @@ Funcionalidade: Inserção de Dados Iniciais
 # --------------------------------------------------
 
 # História de Usuário 3: Geração dos Planos de Dieta
-# Prioridade: Média
+# Prioridade: Alta
 
 Funcionalidade: Geração de Plano de Dieta
 
@@ -111,7 +111,7 @@ Funcionalidade: Geração de Plano de Dieta
 
 # --------------------------------------------------
 # História de Usuário 4: Verificação de resultados pelo profissional de saúde
-# Prioridade: Baixa
+# Prioridade: Alta
 Funcionalidade: Acompanhamento por Profissional
 
 Como um profissional de saúde,
