@@ -1,60 +1,63 @@
-Para calcular os Pontos Não Ajustados (PNA) por caso de uso, o método avalia quatro fatores principais:
+# Especificação de Casos de Uso
 
-Tipo de interação (complexidade do ator):
+## UC-01: Cadastrar Login
+**Tipo de interação:** Complexa e média (interação do usuário final com interface gráfica e banco de dados)
 
-Simples (1 ponto): Outro sistema acessado por interfaces de programação (API)
-Média (2 pontos): Outro sistema acessado interagindo através da rede (TCP/IP)
-Complexa (3 pontos): Um usuário interagindo através de interface gráfica
+**Regras de Negócio:**
+1. Usuário deve fornecer dados pessoais válidos
+2. Sistema deve validar a unicidade do email/username
+3. Senha deve seguir padrões de segurança estabelecidos
 
+**Entidades:** Usuário Final, Credenciais
 
-Regras de negócio:
+**Tipo de manipulação:** Criação de novo registro de usuário no sistema
 
-Simples (1 ponto): Uma regra
-Média (2 pontos): Duas a três regras
-Complexa (3 pontos): Mais de três regras
+## UC-02: Realizar Login
+**Tipo de interação:** Simples e rápida (interação do usuário com interface gráfica e autenticação)
 
+**Regras de Negócio:**
+1. Usuário deve estar previamente cadastrado na base de dados
+2. Credenciais fornecidas devem ser validadas pelo sistema
+3. Sistema deve registrar data/hora do acesso
 
-Número de entidades manipuladas:
+**Entidades:** Usuário Final, Credenciais
 
-Simples (1 ponto): Uma entidade
-Média (2 pontos): Duas a três entidades
-Complexa (3 pontos): Mais de três entidades
+**Tipo de manipulação:** Autenticação e acesso ao sistema
 
+## UC-03: Enviar dados pessoais
+**Tipo de interação:** Complexa e média (interação do usuário final com interface gráfica e banco de dados)
 
-Tipo de manipulação de dados (CRUD):
+**Regras de Negócio:**
+1. Usuário deve estar autenticado no sistema
+2. Dados sensíveis devem ser transmitidos de forma segura
+3. Sistema deve validar consistência dos dados fornecidos
 
-Simples (1 ponto): Ler, excluir
-Média (2 pontos): Criar
-Complexa (3 pontos): Atualizar
+**Entidades:** Usuário Final, Dados Pessoais
 
-# Calculos:
+**Tipo de manipulação:** Criação/atualização de informações do usuário no sistema
 
-| Item | Cálculo | Resultado |
-|------|---------|-----------|
-| **Cálculo PNA** | | |
-| Tipo de interação | Complexa | 3 |
-| Regras de negócio | Complexa | 3 |
-| Entidades | Simples | 1 |
-| Manipulação de dados | Complexa | 3 |
-| Total PNA | 3 + 3 + 1 + 3 | 10 |
-| **Cálculo PA** | | |
-| PA | PNA × c = 10 × 1 | 10 |
-| **Cálculo PUC** | | |
-| PUC | (PA × DA) / 36 = (10 × 18) / 36 | 5 |
-| **Cálculo Esforço** | | |
-| Esforço | PUC × Produtividade = 5 × 20h | 100 horas |
-| **Cálculo Prazo** | | |
-| Prazo | Esforço / Jornada = 100h / 8h | 12,5 dias |
-| **Cálculo Custo** | | |
-| Custo | Esforço × Valor hora = 100h × R$70 | R$7.000,00 |
+## UC-04: Criação do planejamento personalizado
+**Tipo de interação:** Complexa e demorada (interação do profissional da saúde com algoritmos de planejamento e banco de dados)
 
-# UC-01:
+**Regras de Negócio:**
+1. Profissional da saúde deve estar autenticado no sistema
+2. Dados do usuário devem estar completos e disponíveis
+3. Chat GPT deve ter acesso às informações necessárias
+4. Deve considerar as preferências e necessidades específicas do usuário
 
-| Item | Resultado |
-|------|-----------|
-| PNA (Pontos Não Ajustados) | 10 |
-| PA (Pontos Ajustados) | 10 |
-| PUC (Pontos por Caso de Uso) | 5 |
-| Esforço | 100 horas |
-| Prazo | 12,5 dias úteis |
-| Custo | R$7.000,00 |
+**Entidades:** Profissional da Saúde, Chat GPT, Usuário Final, Plano Personalizado
+
+**Tipo de manipulação:** Criação de plano personalizado baseado nos dados do usuário
+
+## UC-05: Validação do planejamento personalizado
+**Tipo de interação:** Complexa e média (interação do profissional da saúde com interface gráfica e plano gerado)
+
+**Regras de Negócio:**
+1. Profissional da saúde deve estar autenticado no sistema
+2. Plano personalizado deve estar previamente criado
+3. Profissional deve avaliar a adequação do plano às necessidades do usuário
+4. Feedback deve ser registrado no sistema
+
+**Entidades:** Profissional da Saúde, Plano Personalizado
+
+**Tipo de manipulação:** Avaliação e aprovação/rejeição do plano personalizado
