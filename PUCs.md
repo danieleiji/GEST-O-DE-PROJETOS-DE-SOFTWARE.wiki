@@ -25,7 +25,7 @@
 
 **Regras de Negócio:**
 1. Usuário Final deve estar autenticado no sistema
-2. Usuário Final deve preencher todos os campos obrigatórios
+2. Usuário Final deve enviar todos os dados necessarios.
 
 **Entidades:** Usuário Final
 
@@ -36,9 +36,8 @@
 
 **Regras de Negócio:**
 1. Chat GPT deve processar os dados do usuário
-2. Profissional da Saúde deve revisar as recomendações geradas
 
-**Entidades:** Profissional da Saúde, Chat GPT, Usuário Final
+**Entidades:** Chat GPT
 
 **Tipo de manipulação:** Criação de plano personalizado baseado nos dados do usuário
 
