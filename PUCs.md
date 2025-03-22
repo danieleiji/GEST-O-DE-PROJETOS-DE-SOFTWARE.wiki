@@ -1,53 +1,7 @@
-# Especificação de Casos de Uso
-
-## UC-01: Cadastrar Login
-**Tipo de interação:** Complexa e média (interação do usuário final com interface gráfica e banco de dados)
-
-**Regras de Negócio:**
-1. Usuário Final deve fornecer dados pessoais válidos
-
-**Entidades:** Usuário Final
-
-**Tipo de manipulação:** Criação do registro de usuário no sistema
-
-## UC-02: Realizar Login
-**Tipo de interação:** Simples e rápida (interação do usuário com interface gráfica e autenticação)
-
-**Regras de Negócio:**
-1. Usuário Final deve estar previamente cadastrado na base de dados
-
-**Entidades:** Usuário Final
-
-**Tipo de manipulação:** Autenticação e acesso ao sistema
-
-## UC-03: Enviar dados pessoais
-**Tipo de interação:** Complexa e média (interação do usuário final com interface gráfica e banco de dados)
-
-**Regras de Negócio:**
-1. Usuário Final deve estar autenticado no sistema
-2. Usuário Final deve enviar todos os dados necessarios.
-
-**Entidades:** Usuário Final
-
-**Tipo de manipulação:** Criação/atualização de informações do usuário no sistema
-
-## UC-04: Criação do planejamento personalizado
-**Tipo de interação:** Complexa e demorada (interação do profissional da saúde com algoritmos de planejamento e banco de dados)
-
-**Regras de Negócio:**
-1. Chat GPT deve processar os dados do usuário
-
-**Entidades:** Chat GPT
-
-**Tipo de manipulação:** Criação de plano personalizado baseado nos dados do usuário
-
-## UC-05: Validação do planejamento personalizado
-**Tipo de interação:** Complexa e média (interação do profissional da saúde com interface gráfica e plano gerado)
-
-**Regras de Negócio:**
-1. Profissional da Saúde deve analisar o plano personalizado
-2. Profissional da Saúde deve registrar sua avaliação no sistema
-
-**Entidades:** Profissional da Saúde
-
-**Tipo de manipulação:** Avaliação e aprovação/rejeição do plano personalizado
+| Caso de Uso | Tipo de interação | Regras de Negócio | Entidades | Tipo de manipulação |
+|-------------|-------------------|-------------------|-----------|---------------------|
+| **UC-01:** Cadastrar Login | Complexa e média (interação do usuário final com interface gráfica e banco de dados) | 1. Usuário Final deve fornecer dados pessoais válidos | Usuário Final | Criação do registro de usuário no sistema |
+| **UC-02:** Realizar Login | Simples e rápida (interação do usuário com interface gráfica e autenticação) | 1. Usuário Final deve estar previamente cadastrado na base de dados | Usuário Final | Autenticação e acesso ao sistema |
+| **UC-03:** Enviar dados pessoais | Complexa e média (interação do usuário final com interface gráfica e banco de dados) | 1. Usuário Final deve estar autenticado no sistema<br>2. Usuário Final deve enviar todos os dados necessarios. | Usuário Final | Criação/atualização de informações do usuário no sistema |
+| **UC-04:** Criação do planejamento personalizado | Complexa e demorada (interação do profissional da saúde com algoritmos de planejamento e banco de dados) | 1. Chat GPT deve processar os dados do usuário | Chat GPT | Criação de plano personalizado baseado nos dados do usuário |
+| **UC-05:** Validação do planejamento personalizado | Complexa e média (interação do profissional da saúde com interface gráfica e plano gerado) | 1. Profissional da Saúde deve analisar o plano personalizado<br>2. Profissional da Saúde deve registrar sua avaliação no sistema | Profissional da Saúde | Avaliação e aprovação/rejeição do plano personalizado |
