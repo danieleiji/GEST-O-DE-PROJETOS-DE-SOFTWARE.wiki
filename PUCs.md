@@ -1,4 +1,33 @@
-Calculos:
+Para calcular os Pontos Não Ajustados (PNA) por caso de uso, o método avalia quatro fatores principais:
+
+Tipo de interação (complexidade do ator):
+
+Simples (1 ponto): Outro sistema acessado por interfaces de programação (API)
+Média (2 pontos): Outro sistema acessado interagindo através da rede (TCP/IP)
+Complexa (3 pontos): Um usuário interagindo através de interface gráfica
+
+
+Regras de negócio:
+
+Simples (1 ponto): Uma regra
+Média (2 pontos): Duas a três regras
+Complexa (3 pontos): Mais de três regras
+
+
+Número de entidades manipuladas:
+
+Simples (1 ponto): Uma entidade
+Média (2 pontos): Duas a três entidades
+Complexa (3 pontos): Mais de três entidades
+
+
+Tipo de manipulação de dados (CRUD):
+
+Simples (1 ponto): Ler, excluir
+Média (2 pontos): Criar
+Complexa (3 pontos): Atualizar
+
+# Calculos:
 
 | Item | Cálculo | Resultado |
 |------|---------|-----------|
@@ -19,7 +48,7 @@ Calculos:
 | **Cálculo Custo** | | |
 | Custo | Esforço × Valor hora = 100h × R$70 | R$7.000,00 |
 
-UC-01:
+# UC-01:
 
 | Item | Resultado |
 |------|-----------|
