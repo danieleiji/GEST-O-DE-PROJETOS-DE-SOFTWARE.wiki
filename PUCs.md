@@ -6,9 +6,8 @@
 **Regras de Negócio:**
 1. Usuário deve fornecer dados pessoais válidos
 2. Sistema deve validar a unicidade do email/username
-3. Senha deve seguir padrões de segurança estabelecidos
 
-**Entidades:** Usuário Final, Credenciais
+**Entidades:** Usuário Final
 
 **Tipo de manipulação:** Criação de novo registro de usuário no sistema
 
@@ -20,7 +19,7 @@
 2. Credenciais fornecidas devem ser validadas pelo sistema
 3. Sistema deve registrar data/hora do acesso
 
-**Entidades:** Usuário Final, Credenciais
+**Entidades:** Usuário Final
 
 **Tipo de manipulação:** Autenticação e acesso ao sistema
 
@@ -32,7 +31,7 @@
 2. Dados sensíveis devem ser transmitidos de forma segura
 3. Sistema deve validar consistência dos dados fornecidos
 
-**Entidades:** Usuário Final, Dados Pessoais
+**Entidades:** Usuário Final
 
 **Tipo de manipulação:** Criação/atualização de informações do usuário no sistema
 
@@ -45,7 +44,7 @@
 3. Chat GPT deve ter acesso às informações necessárias
 4. Deve considerar as preferências e necessidades específicas do usuário
 
-**Entidades:** Profissional da Saúde, Chat GPT, Usuário Final, Plano Personalizado
+**Entidades:** Profissional da Saúde, Chat GPT, Usuário Final
 
 **Tipo de manipulação:** Criação de plano personalizado baseado nos dados do usuário
 
@@ -58,6 +57,6 @@
 3. Profissional deve avaliar a adequação do plano às necessidades do usuário
 4. Feedback deve ser registrado no sistema
 
-**Entidades:** Profissional da Saúde, Plano Personalizado
+**Entidades:** Profissional da Saúde
 
 **Tipo de manipulação:** Avaliação e aprovação/rejeição do plano personalizado
