@@ -139,13 +139,7 @@ Para poder monitorar sua evolução e intervir se necessário.
 
 # 1.1 Modelo de Processo As Is
 ![{AE590B9B-AE38-4B3E-A3EC-39506E13DE89}](https://github.com/user-attachments/assets/4487b1bf-ac31-433e-8317-fb4d91475356)
-
-Novo
 ![image](https://github.com/user-attachments/assets/7556701e-feb4-49a0-81f2-bd82266fe4d5)
-
-
-Velho
-![{1E7ABC85-EE87-41B8-9050-29DA3D157A1E}](https://github.com/user-attachments/assets/cc59dc2f-832d-4c8a-bdd1-d60919ab6ba5)
 
 
 # 1.2 Modelo de Processo To Be
