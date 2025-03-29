@@ -148,4 +148,5 @@ Para poder monitorar sua evolução e intervir se necessário.
 
 
 # 1.3 Diagrama de Casos de uso
-![Diagramacaso drawio](https://github.com/user-attachments/assets/cf05a1d0-a4c6-4741-ac8e-ba219a38dd39)
+![image](https://github.com/user-attachments/assets/e2ca5b82-ec6b-47c8-933a-6851a5b8271b)
+
