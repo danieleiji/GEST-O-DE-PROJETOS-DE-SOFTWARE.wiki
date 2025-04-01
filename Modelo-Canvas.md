@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/0315f7de-9625-4730-8605-7f980100d941)
+![Canvas_FitAI_v2](https://github.com/user-attachments/assets/a0693de7-4417-4ca5-84b8-e00367259ac8)
