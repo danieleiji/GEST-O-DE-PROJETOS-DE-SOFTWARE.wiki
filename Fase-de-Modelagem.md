@@ -162,6 +162,7 @@ Para poder monitorar sua evolução e intervir se necessário.
 ![image](https://github.com/user-attachments/assets/7b12f771-7f91-44bb-900c-4f8b0f99aff6)
 
 # 1.3 Diagrama de Casos de uso
+tinha que ter uma linha entre o uc 2 e o 3 
 ![image](https://github.com/user-attachments/assets/e2ca5b82-ec6b-47c8-933a-6851a5b8271b)
 
 ## 1.3.1 Especificação dos casos de uso
