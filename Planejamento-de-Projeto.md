@@ -1,4 +1,4 @@
-*Backlog de Produto 
+## Backlog de Produto 
 ---
 
 **1. Histórias de Usuário Principais:**
@@ -37,3 +37,41 @@
 *   **H6 (Visualizar Plano):** Usuário visualiza claramente o plano de dieta e treino aprovado no app.
 
 ---
+
+---
+## Complexidade de Casos de Uso
+Okay, vamos formatar a estimativa de complexidade em formato de grade.
+
+**1. Ponderação dos Atores (UAW - Unadjusted Actor Weight)**
+
+| Tipo      | Ator                  | Complexidade | Peso | Qtd | Subtotal |
+| :-------- | :-------------------- | :----------- | :--- | :-- | :------- |
+| Simples   | Chat GPT (API)        | Simples      | 1    | 1   | 1        |
+| Médio     | -                     | Médio        | 2    | 0   | 0        |
+| Complexo  | Usuário Final (GUI)   | Complexo     | 3    | 1   | 3        |
+| Complexo  | Profissional Saúde (GUI)| Complexo     | 3    | 1   | 3        |
+|           |                       |              |      | **Total UAW:** | **7**    |
+
+**2. Ponderação dos Casos de Uso (UUCW - Unadjusted Use Case Weight)**
+
+| ID    | Caso de Uso                           | Complexidade Estimada | Peso | Qtd | Subtotal |
+| :---- | :------------------------------------ | :-------------------- | :--- | :-- | :------- |
+| UC-02 | Realizar Login                        | Simples               | 5    | 1   | 5        |
+| UC-01 | Cadastrar Login                       | Médio                 | 10   | 1   | 10       |
+| UC-03 | Enviar dados pessoais                 | Médio                 | 10   | 1   | 10       |
+| UC-04 | Criação do planejamento personalizado | Médio                 | 10   | 1   | 10       |
+| UC-05 | Validação do planejamento personalizado | Médio                 | 10   | 1   | 10       |
+|       | -                                     | Complexo              | 15   | 0   | 0        |
+|       |                                       |                       |      | **Total UUCW:** | **45**   |
+
+**3. Cálculo dos Pontos por Casos de Uso Não Ajustados (UUCP)**
+
+| Componente | Valor |
+| :--------- | :---- |
+| UAW        | 7     |
+| UUCW       | 45    |
+| **UUCP (UAW + UUCW)** | **52** |
+
+**Resultado:**
+
+A complexidade funcional não ajustada estimada para o projeto FitAI é **52 UUCP**.
