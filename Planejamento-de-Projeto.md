@@ -78,3 +78,22 @@ A complexidade funcional não ajustada estimada para o projeto FitAI é **52 UUC
 ---
 ---
 ## Prazo e Custos do Projeto
+**Estimativa de Esforço, Prazo e Custos - FitAI (Baseado em UCP)**
+
+| Item                 | Detalhe / Fórmula         | Valor            | Unidade         |
+| :------------------- | :------------------------ | :--------------- | :-------------- |
+| UUCP                 | (Calculado Anteriormente) | 52               | Pontos          |
+| Fator de Ajuste (C)  | (Fornecido)               | 1                | -               |
+| **AUCP**             | UUCP * C                  | **52**           | **Pontos**      |
+| Taxa Esforço (PUC)   | (Fornecido)               | 20               | horas/AUCP      |
+| **Esforço Total**    | AUCP * PUC                | **1040**         | **horas**       |
+| Jornada Diária       | (Fornecido)               | 8                | horas/dia       |
+| **Prazo Estimado**   | Esforço / Jornada         | **130**          | **dias úteis**  |
+| Custo por Hora       | (Fornecido)               | R$ 70,00         | R$/hora         |
+| **Custo Estimado**   | Esforço * Custo por Hora  | **R$ 72.800,00** | **R$**          |
+
+**Resumo:**
+
+*   **Esforço Estimado:** 1040 horas
+*   **Prazo Estimado:** 130 dias úteis
+*   **Custo Estimado:** R$ 72.800,00
