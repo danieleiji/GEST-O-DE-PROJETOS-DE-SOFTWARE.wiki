@@ -40,8 +40,6 @@
 
 ---
 ## Complexidade de Casos de Uso
-Okay, vamos formatar a estimativa de complexidade em formato de grade.
-
 **1. Ponderação dos Atores (UAW - Unadjusted Actor Weight)**
 
 | Tipo      | Ator                  | Complexidade | Peso | Qtd | Subtotal |
