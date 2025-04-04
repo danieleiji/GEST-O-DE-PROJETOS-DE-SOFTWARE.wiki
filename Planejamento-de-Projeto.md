@@ -73,3 +73,8 @@
 **Resultado:**
 
 A complexidade funcional não ajustada estimada para o projeto FitAI é **52 UUCP**.
+
+
+---
+---
+## Prazo e Custos do Projeto
