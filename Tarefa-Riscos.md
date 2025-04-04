@@ -1,4 +1,3 @@
-Okay, here's a more condensed and visually streamlined version of the risk analysis using a Markdown table, focusing on brevity while retaining the core information.
 
 ## Análise de Riscos Resumida - Projeto FitAI
 
