@@ -46,7 +46,15 @@
 ### WIKI
 * 〖 Home 〗-> Descrição do Projeto
 * 〖 CANVAS de Projeto 〗-> Modelo Canvas 
-* 〖 Plano de Gestão de Configuração de Software - GCS 〗-> Organização padrão do projeto
+* 〖 Itens de configuração (IC's) 〗-> Organização padrão do projeto
+
+* 〖 Backlog 〗
+* 〖 PUC 〗
+* 〖 Analise de Riscos 〗
+* 〖 Quadro Kanban 〗
+Modelo de Processo de Negócio As Is/toBe
+Casos de Uso
+
 * 〖 Planejamento de Projeto 〗-> PUC, Backlog e análise de riscos.
 * 〖 Fase de Modelagem 〗-> Modelo As Is/toBe, casos de uso, regras de negócio e requisitos.
 
