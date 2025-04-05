@@ -112,4 +112,3 @@ A complexidade funcional não ajustada estimada para o projeto FitAI é **52 UUC
 | `[H4-T6]` API - Disparar Geração                      |                                                |                                          |                                   |
 | `[H4-T8]` Backend - Logging IA                        |                                                |                                          |                                   |
 |                                                       |                                                |                                          |                                   |
-|                                                       | *(WIP Limit: 3)*                               | *(WIP Limit: 4)*                         |                                   |
