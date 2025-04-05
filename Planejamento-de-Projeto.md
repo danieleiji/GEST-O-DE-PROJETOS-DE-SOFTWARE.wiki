@@ -5,14 +5,14 @@
 
 | ID | Descrição da História                                                                                                              | Funcionalidade Principal          | Ator Principal     |
 | :-- | :--------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------- | :----------------- |
-| H1 | Como *novo usuário*, quero *me cadastrar* com meus dados básicos para *criar minha conta*.                                            | Cadastro de Usuário             | Usuário            |
-| H2 | Como *usuário cadastrado*, quero *fazer login* para *acessar meu perfil e funcionalidades*.                                          | Login de Usuário                | Usuário            |
-| H3 | Como *usuário*, quero *inserir/atualizar meus dados* (pessoais, saúde, objetivos, preferências) para *gerar um plano adequado*.      | Inserir/Atualizar Dados Pessoais | Usuário            |
-| H4 | Como *usuário*, quero *solicitar a geração de um plano* de dieta e exercícios pela IA com base *nos meus dados*.                     | Gerar Plano Personalizado (IA)  | Usuário            |
+| H1 | Como *novo usuário*, quero *me cadastrar* com meus dados básicos para *criar minha conta*.                                            | Cadastro de Usuário             | Usuário Final           |
+| H2 | Como *usuário cadastrado*, quero *fazer login* para *acessar meu perfil e funcionalidades*.                                          | Login de Usuário                | Usuário Final            |
+| H3 | Como *usuário*, quero *inserir/atualizar meus dados* (pessoais, saúde, objetivos, preferências) para *gerar um plano adequado*.      | Inserir/Atualizar Dados Pessoais | Usuário Final            |
+| H4 | Como *usuário*, quero *solicitar a geração de um plano* de dieta e exercícios pela IA com base *nos meus dados*.                     | Gerar Plano Personalizado (IA)  | Usuário Final            |
 | H5 | Como *profissional da saúde*, quero *revisar os planos gerados pela IA* para *garantir segurança e adequação*.                      | Validar Plano Personalizado     | Profissional Saúde |
-| H6 | Como *usuário*, quero *visualizar meu plano personalizado e validado* de forma clara para *poder segui-lo*.                           | Visualizar Plano Aprovado       | Usuário            |
-| H7 | Como *usuário*, quero *registrar meu progresso* para *acompanhar minha evolução e permitir ajustes*.                                | Registrar Progresso             | Usuário            |
-| H8 | Como *usuário*, quero que *meu plano seja ajustado* com base no *meu progresso* para *otimizar meus resultados*.                     | Ajustar Plano (IA)              | Usuário            |
+| H6 | Como *usuário*, quero *visualizar meu plano personalizado e validado* de forma clara para *poder segui-lo*.                           | Visualizar Plano Aprovado       | Usuário Final            |
+| H7 | Como *usuário*, quero *registrar meu progresso* para *acompanhar minha evolução e permitir ajustes*.                                | Registrar Progresso             | Usuário Final            |
+| H8 | Como *usuário*, quero que *meu plano seja ajustado* com base no *meu progresso* para *otimizar meus resultados*.                     | Ajustar Plano (IA)              | Usuário Final            |
 
 **2. Priorização Inicial do Backlog:**
 
