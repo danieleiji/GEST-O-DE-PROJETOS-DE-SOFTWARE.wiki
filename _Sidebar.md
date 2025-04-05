@@ -16,4 +16,4 @@
 * [〖 Especificações Complementares 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Especifica%C3%A7%C3%B5es-Complementares)
 
 ##  Plano de Gestão de Configuração de Software - GCS 
-* [〖 Itens de Comfiguração (IC's) 〗]()
+* [〖 Itens de Comfiguração (IC's) 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Itens-de-configura%C3%A7%C3%A3o)
