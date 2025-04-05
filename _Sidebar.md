@@ -15,5 +15,5 @@
 * 〖 Modelo de Processo de Negócio AsIs/ToBe 〗
 * 〖 Especificações Complementares 〗
 
-#### 〖 Plano de Gestão de Configuração de Software - GCS 〗
+##  Plano de Gestão de Configuração de Software - GCS 
 * 〖 Itens de Comfiguração (IC's) 〗
