@@ -1,5 +1,4 @@
 # 1.2 Diagrama de Casos de uso
-tinha que ter uma linha entre o uc 2 e o 3 
 ![image](https://github.com/user-attachments/assets/e2ca5b82-ec6b-47c8-933a-6851a5b8271b)
 
 ## 1.2.1 Especificação dos casos de uso
