@@ -44,21 +44,24 @@
 * Nomenclatura: nome_documento_vX.X.X.ext
 
 ### WIKI
-* 〖 Home 〗-> Descrição do Projeto
-* 〖 CANVAS de Projeto 〗-> Modelo Canvas 
-* 〖 Itens de configuração (IC's) 〗-> Organização padrão do projeto
 
-* 〖 Backlog 〗
-* 〖 PUC 〗
-* 〖 Analise de Riscos 〗
+#### 〖 Home 〗
+#### 〖 CANVAS de Projeto 〗
+
+#### 〖 Planejamento de Projeto 〗
+* 〖 Backlog de Produto 〗
+* 〖 Prazo e Custos 〗
+* 〖 Analisar de riscos 〗
 * 〖 Quadro Kanban 〗
-Modelo de Processo de Negócio As Is/toBe
-Casos de Uso
+#### 〖 Fase de Modelagem 〗
+* 〖 Modelagem de Casos de Uso 〗
+* 〖 Modelo de Processo de Negócio AsIs/ToBe 〗
+* 〖 Especificações Complementares 〗
 
-* 〖 Planejamento de Projeto 〗-> PUC, Backlog e análise de riscos.
-* 〖 Fase de Modelagem 〗-> Modelo As Is/toBe, casos de uso, regras de negócio e requisitos.
+#### 〖 Plano de Gestão de Configuração de Software - GCS 〗
+* 〖 Itens de Comfiguração (IC's) 〗
 
-* Versão final deve ficar disponível na WIKI do repositório.
+#### OBS: Versão final deve ficar disponível na WIKI do repositório.
 
 ## 💻 Scripts
 
