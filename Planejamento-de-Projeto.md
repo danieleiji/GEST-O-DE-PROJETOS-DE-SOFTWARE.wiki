@@ -97,3 +97,19 @@ A complexidade funcional não ajustada estimada para o projeto FitAI é **52 UUC
 *   **Esforço Estimado:** 1040 horas
 *   **Prazo Estimado:** 130 dias úteis
 *   **Custo Estimado:** R$ 72.800,00
+
+
+
+**Quadro Kanban:**
+
+
+| Sprint Backlog / A Fazer (To Do)                      | Em Andamento (In Progress)                     | Revisão / Teste (Review/QA)              | Concluído (Done)                  |
+| :---------------------------------------------------- | :--------------------------------------------- | :--------------------------------------- | :-------------------------------- |
+| `[H3-T2]` Frontend - Meus Dados                       | `[H3-T4]` Backend - Persistir Dados            | `[H3-T1]` UI - Meus Dados                | `[SYS-T2]` DB - Estrutura Plano   |
+| `[H3-T6]` Integração - Meus Dados                     | `[H4-T2]` Frontend - Acionar Geração           | `[H3-T3]` API - Salvar Dados Perfil    | `[H4-T1]` UI - Botão Gerar Plano  |
+| `[H4-T4]` **[RISCO T1/P2]** Backend - Enviar Dados IA   | `[H4-T3]` **[RISCO T1/P2]** Backend - Conexão IA | `[H4-T7]` Frontend - Feedback Visual     |                                   |
+| `[H4-T5]` Backend - Tratar Resposta IA (inicial)      |                                                | `[H3-T5]` Testes - Dados Perfil          |                                   |
+| `[H4-T6]` API - Disparar Geração                      |                                                |                                          |                                   |
+| `[H4-T8]` Backend - Logging IA                        |                                                |                                          |                                   |
+|                                                       |                                                |                                          |                                   |
+|                                                       | *(WIP Limit: 3)*                               | *(WIP Limit: 4)*                         |                                   |
