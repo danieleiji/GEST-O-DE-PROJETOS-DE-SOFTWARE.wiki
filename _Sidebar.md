@@ -5,15 +5,15 @@
 * [〖 CANVAS de Projeto 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Modelo-Canvas)
 
 ## Planejamento de Projeto
-* 〖 Backlog de Produto 〗(https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Backlog-de-Produto) 
-* 〖 Prazo e Custos 〗(https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/PUC)
-* 〖 Analisar de riscos 〗(https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Analise-de-risco)
-* 〖 Quadro Kanban 〗(https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Quadro-Kanban)
+* [〖 Backlog de Produto 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Backlog-de-Produto) 
+* [〖 Prazo e Custos 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/PUC)
+* [〖 Analisar de riscos 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Analise-de-risco)
+* [〖 Quadro Kanban 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Quadro-Kanban)
 
 ## Fase de Modelagem
-* 〖 Modelagem de Casos de Uso 〗()
-* 〖 Modelo de Processo de Negócio AsIs/ToBe 〗()
-* 〖 Especificações Complementares 〗()
+* [〖 Modelagem de Casos de Uso 〗]()
+* [〖 Modelo de Processo de Negócio AsIs/ToBe 〗]()
+* [〖 Especificações Complementares 〗]()
 
 ##  Plano de Gestão de Configuração de Software - GCS 
-* 〖 Itens de Comfiguração (IC's) 〗()
+* [〖 Itens de Comfiguração (IC's) 〗]()
