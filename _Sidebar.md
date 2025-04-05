@@ -11,7 +11,7 @@
 * [〖 Quadro Kanban 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Quadro-Kanban)
 
 ## Fase de Modelagem
-* [〖 Modelagem de Casos de Uso 〗]()
+* [〖 Modelagem de Casos de Uso 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Modelagem-de-Casos-de-uso)
 * [〖 Modelo de Processo de Negócio AsIs/ToBe 〗]()
 * [〖 Especificações Complementares 〗]()
 
