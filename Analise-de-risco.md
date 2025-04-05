@@ -20,7 +20,7 @@ T3: Sobrecarga do servidor devido a alto número de usuários ou requisições �
 | :----------------------------------------------------------------- | :------------ | :------ | :------------------------- |
 | Indisponibilidade dos profissionais da saúde para validação.        | Média         | Alta    | **Alta**                   |
 | Falta de experiência da equipe com API ChatGPT ou similar.          | Média         | Média   | **Média**                  |
-| Baixa adesão/retenção de usuários ao aplicativo.                   | Alta          | Alta    | **Alta **         |
+| Baixa adesão/retenção de usuários ao aplicativo.                   | Alta          | Alta    | **Alta**         |
 | Recursos financeiros insuficientes para completar desenvolvimento. | Média         | Alta    | **Alta**                   |
 | Alteração nas legislações sobre uso de IA na saúde.               | Baixa         | Alta    | **Média**                  |
 | Aumento não controlado do escopo (Scope Creep).                    | Alta          | Média   | **Alta**                   |
