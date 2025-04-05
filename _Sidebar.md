@@ -13,7 +13,7 @@
 ## Fase de Modelagem
 * [〖 Modelagem de Casos de Uso 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Modelagem-de-Casos-de-uso)
 * [〖 Modelo de Processo de Negócio AsIs/ToBe 〗]()
-* [〖 Especificações Complementares 〗]()
+* [〖 Especificações Complementares 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Especifica%C3%A7%C3%B5es-Complementares)
 
 ##  Plano de Gestão de Configuração de Software - GCS 
 * [〖 Itens de Comfiguração (IC's) 〗]()
