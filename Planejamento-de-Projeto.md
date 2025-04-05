@@ -5,14 +5,14 @@
 
 | ID | Descrição da História                                                                                                              | Funcionalidade Principal          | Ator Principal     |
 | :-- | :--------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------- | :----------------- |
-| H1 | Como *novo usuário*, quero *me cadastrar* com meus dados básicos para *criar minha conta*.                                            | Cadastro de Usuário             | Usuário Final        |
-| H2 | Como *usuário cadastrado*, quero *fazer login* para *acessar meu perfil e funcionalidades*.                                          | Login de Usuário                | Usuário Final            |
-| H3 | Como *usuário*, quero *inserir/atualizar meus dados* (pessoais, saúde, objetivos, preferências) para *gerar um plano adequado*.      | Inserir/Atualizar Dados Pessoais | Usuário Final            |
-| H4 | Como *usuário*, quero *solicitar a geração de um plano* de dieta e exercícios pela IA com base *nos meus dados*.                     | Gerar Plano Personalizado (IA)  | Usuário Final            |
+| H1 | Como *novo usuário*, quero *me cadastrar* com meus dados básicos para *criar minha conta*.                                            | Cadastro de Usuário             | Usuário            |
+| H2 | Como *usuário cadastrado*, quero *fazer login* para *acessar meu perfil e funcionalidades*.                                          | Login de Usuário                | Usuário            |
+| H3 | Como *usuário*, quero *inserir/atualizar meus dados* (pessoais, saúde, objetivos, preferências) para *gerar um plano adequado*.      | Inserir/Atualizar Dados Pessoais | Usuário            |
+| H4 | Como *usuário*, quero *solicitar a geração de um plano* de dieta e exercícios pela IA com base *nos meus dados*.                     | Gerar Plano Personalizado (IA)  | Usuário            |
 | H5 | Como *profissional da saúde*, quero *revisar os planos gerados pela IA* para *garantir segurança e adequação*.                      | Validar Plano Personalizado     | Profissional Saúde |
-| H6 | Como *usuário*, quero *visualizar meu plano personalizado e validado* de forma clara para *poder segui-lo*.                           | Visualizar Plano Aprovado       | Usuário Final            |
-| H7 | Como *usuário*, quero *registrar meu progresso* para *acompanhar minha evolução e permitir ajustes*.                                | Registrar Progresso             | Usuário Final            |
-| H8 | Como *usuário*, quero que *meu plano seja ajustado* com base no *meu progresso* para *otimizar meus resultados*.                     | Ajustar Plano (IA)              | Usuário Final            |
+| H6 | Como *usuário*, quero *visualizar meu plano personalizado e validado* de forma clara para *poder segui-lo*.                           | Visualizar Plano Aprovado       | Usuário            |
+| H7 | Como *usuário*, quero *registrar meu progresso* para *acompanhar minha evolução e permitir ajustes*.                                | Registrar Progresso             | Usuário            |
+| H8 | Como *usuário*, quero que *meu plano seja ajustado* com base no *meu progresso* para *otimizar meus resultados*.                     | Ajustar Plano (IA)              | Usuário            |
 
 **2. Priorização Inicial do Backlog:**
 
@@ -105,10 +105,10 @@ A complexidade funcional não ajustada estimada para o projeto FitAI é **52 UUC
 
 | Sprint Backlog / A Fazer (To Do)                      | Em Andamento (In Progress)                     | Revisão / Teste (Review/QA)              | Concluído (Done)                  |
 | :---------------------------------------------------- | :--------------------------------------------- | :--------------------------------------- | :-------------------------------- |
-| `[H3-T2]` Frontend - Meus Dados                       | `[H3-T4]` Backend - Persistir Dados            | `[H3-T1]` UI - Meus Dados                | `[SYS-T2]` DB - Estrutura Plano   |
-| `[H3-T6]` Integração - Meus Dados                     | `[H4-T2]` Frontend - Acionar Geração           | `[H3-T3]` API - Salvar Dados Perfil    | `[H4-T1]` UI - Botão Gerar Plano  |
-| `[H4-T4]` **[RISCO T1/P2]** Backend - Enviar Dados IA   | `[H4-T3]` **[RISCO T1/P2]** Backend - Conexão IA | `[H4-T7]` Frontend - Feedback Visual     |                                   |
-| `[H4-T5]` Backend - Tratar Resposta IA (inicial)      |                                                | `[H3-T5]` Testes - Dados Perfil          |                                   |
-| `[H4-T6]` API - Disparar Geração                      |                                                |                                          |                                   |
-| `[H4-T8]` Backend - Logging IA                        |                                                |                                          |                                   |
+| Frontend - Meus Dados                       |Backend - Persistir Dados            |UI - Meus Dados                | DB - Estrutura Plano   |
+| Integração - Meus Dados                     |Frontend - Acionar Geração           |API - Salvar Dados Perfil    |UI - Botão Gerar Plano  |
+| Backend - Enviar Dados IA   | Backend - Conexão IA |Frontend - Feedback Visual     |                                   |
+| Backend - Tratar Resposta IA (inicial)      |                                                | Testes - Dados Perfil          |                                   |
+| API - Disparar Geração                      |                                                |                                          |                                   |
+| Backend - Logging IA                        |                                                |                                          |                                   |
 |                                                       |                                                |                                          |                                   |
