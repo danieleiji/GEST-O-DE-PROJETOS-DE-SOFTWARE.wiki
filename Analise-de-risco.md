@@ -15,15 +15,15 @@ T2: Incompatibilidade com ampla gama de dispositivos móveis (Android/iOS antigo
 T3: Sobrecarga do servidor devido a alto número de usuários ou requisições à IA.
 
 
-## **Probabilidade de impacto**
-| Risco  | Probabilidade | Direita |
-|:---------|:-----------:|--------:|
-|Indisponibilidade dos profissionais da saúde para análise inicial do projeto. | Texto B     | Texto C |
-|Falta de experiência da equipe para o desenvolvimento da API.| Exemplo 2   | Exemplo 3 |
-|Falta de aderência do público ao app.| Exemplo 2   | Exemplo 3 |
-|Recursos financeiros limitados.| Exemplo 2   | Exemplo 3 |
-|Alteração nas legislações governamentais sobre o uso de IA para área da saúde.| Exemplo 2   | Exemplo 3 |
-|Indisponibilidade do ChatGPT.| Exemplo 2   | Exemplo 3 |
-|Incompatibilidade com dispositivos móveis.| Exemplo 2   | Exemplo 3 |
-|Sobrecarga do servidor onde o app ficará hospedado.| Exemplo 2   | Exemplo 3 |
 
+| Risco                                                              | Probabilidade | Impacto | Importância|
+| :----------------------------------------------------------------- | :------------ | :------ | :------------------------- |
+| Indisponibilidade dos profissionais da saúde para validação.        | Média         | Alta    | **Alta**                   |
+| Falta de experiência da equipe com API ChatGPT ou similar.          | Média         | Média   | **Média**                  |
+| Baixa adesão/retenção de usuários ao aplicativo.                   | Alta          | Alta    | **Alta **         |
+| Recursos financeiros insuficientes para completar desenvolvimento. | Média         | Alta    | **Alta**                   |
+| Alteração nas legislações sobre uso de IA na saúde.               | Baixa         | Alta    | **Média**                  |
+| Aumento não controlado do escopo (Scope Creep).                    | Alta          | Média   | **Alta**                   |
+| Indisponibilidade ou instabilidade da API do ChatGPT.              | Média         | Alta    | **Alta**                   |
+| Incompatibilidade com dispositivos móveis diversos/antigos.        | Média         | Média   | **Média**                  |
+| Sobrecarga do servidor (alto tráfego ou requisições IA).           | Média         | Alta    | **Alta**                   |
