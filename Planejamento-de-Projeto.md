@@ -98,7 +98,7 @@ A complexidade funcional não ajustada estimada para o projeto FitAI é **52 UUC
 *   **Prazo Estimado:** 130 dias úteis
 *   **Custo Estimado:** R$ 72.800,00
 
-
+## Analise de risco
 **Riscos Identificados:**
 
 *   **Pessoas:** <br>
@@ -129,9 +129,9 @@ T3: Sobrecarga do servidor devido a alto número de usuários ou requisições �
 | Sobrecarga do servidor (alto tráfego ou requisições IA).           | Média         | Alta    | **Alta**                   |
 
 
-# Ações de Mitigação e Contingência
+### Ações de Mitigação e Contingência
 
-## **Pessoas**
+### **Pessoas**
 
 ### **P1: Indisponibilidade dos profissionais da saúde para validação.**
 - **Ação de mitigação**: Planejar com antecedência e contratar consultores ou profissionais externos para garantir a validação.
@@ -147,7 +147,7 @@ T3: Sobrecarga do servidor devido a alto número de usuários ou requisições �
 
 ---
 
-## **Projeto**
+### **Projeto**
 
 ### **J1: Recursos financeiros insuficientes para completar o desenvolvimento/lançamento.**
 - **Ação de mitigação**: Revisar o orçamento e buscar parcerias ou investimentos externos.
@@ -163,7 +163,7 @@ T3: Sobrecarga do servidor devido a alto número de usuários ou requisições �
 
 ---
 
-## **Tecnologia**
+### **Tecnologia**
 
 ### **T1: Indisponibilidade ou instabilidade da API do ChatGPT.**
 - **Ação de mitigação**: Monitorar a API constantemente e ter uma solução de backup, como uma API alternativa.
