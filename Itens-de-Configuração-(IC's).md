@@ -7,7 +7,6 @@
 * Modelo de Processo As-Is
 * Modelo de Processo To-Be
 * Documentação Técnica (estrutura dos módulos, API, etc.)
-* Manual do Usuário
 
 ## 💻 Scripts
 
