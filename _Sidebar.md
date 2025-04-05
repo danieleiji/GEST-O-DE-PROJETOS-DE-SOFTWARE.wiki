@@ -1,7 +1,19 @@
 # FitAI
 
+## Modelo de negócio
 * [〖 Home 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki) 
 * [〖 CANVAS de Projeto 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Modelo-Canvas)
-* [〖 Plano de Gestão de Configuração de Software - GCS 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Plano-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software-%E2%80%90-GCS)
-* [〖 Planejamento de Projeto 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Planejamento-de-Projeto)
-* [〖 Fase de Modelagem 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Fase-de-Modelagem)
+
+## Planejamento de Projeto
+* 〖 Backlog de Produto 〗
+* 〖 Prazo e Custos 〗
+* 〖 Analisar de riscos 〗
+* 〖 Quadro Kanban 〗
+
+## Fase de Modelagem
+* 〖 Modelagem de Casos de Uso 〗
+* 〖 Modelo de Processo de Negócio AsIs/ToBe 〗
+* 〖 Especificações Complementares 〗
+
+#### 〖 Plano de Gestão de Configuração de Software - GCS 〗
+* 〖 Itens de Comfiguração (IC's) 〗
