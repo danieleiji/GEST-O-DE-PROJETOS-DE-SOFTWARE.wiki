@@ -1,9 +1,9 @@
 | UC | Tipo de interação | Regras de negócio | Entidades | Tipo de manipulação | Total de PNAs | Coeficientes | PA | DA | PUC |
-|----|------------------|-------------------|-----------|---------------------|---------------|--------------|----|----|-----|
-| UC-01: Realizar login |||
-| UC-02: Enviar dados pessoais |||
-| UC-03: Validação do planejamento personalizado |||
-| UC-04: Visualização do planejamento personalizado |||
+|----|:-----------------:|:-----------------:|:---------:|:-------------------:|:-------------:|:------------:|:--:|:--:|:---:|
+| UC-01: Realizar login |3|1|1|3|6|1|6|18|3|
+| UC-02: Enviar dados pessoais |4|1|2|3|10|1|10|18|5|
+| UC-03: Validação do planejamento personalizado |4|1|2|4|11|1|11|18|5,5|
+| UC-04: Visualização do planejamento personalizado |3|1|2|3|9|1|9|18|4,5|
 
 ## Detalhamento dos casos de uso
 * **UC-01: Realizar login**
