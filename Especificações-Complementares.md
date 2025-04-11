@@ -1,6 +1,6 @@
 # Especificação das regras de negócio.
 * RN01 – O usuário final só poderá criar um plano personalizado após ter realizado o login.
-* RN02 – O planejamento personalizado deve ser revisado por um profissional da saúde.
+* RN02 – O plano personalizado deve ser revisado por um profissional da saúde.
 * RN03 – O histórico dos planos personalizados deve ficar armazenado por até 6 meses para serem utilizados como base para o Chat GPT.
 * RN04 - O histórico dos planos personalizados gerados devem ficar disponíveis para a visualização do usuário final durante 6 meses.
 * RN05 - O plano personalizado deve conter as seguintes páginas com seus respectivos atributos:
