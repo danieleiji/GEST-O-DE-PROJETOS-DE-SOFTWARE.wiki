@@ -6,5 +6,34 @@
 | UC-04: Visualização do planejamento personalizado |||
 
 ## Detalhamento dos casos de uso
-* UC-01: Realizar login
-  * Tipo de interação:
+* **UC-01: Realizar login**
+  * **Tipo de interação:** Complexa (Um usuário interagindo através de interface gráfica)
+  * **Regras de negócio:**
+     * RN01 – O usuário final só poderá criar um plano personalizado após ter realizado o login.
+  * **Entidades:** Usuário Final
+  * **Tipo de manipulação:** Ler, Criar
+
+* **UC-02: Enviar dados pessoais**
+  * **Tipo de interação:** Complexa e Simples (Um usuário interagindo através de interface gráfica e API Chat GPT)
+  * **Regras de negócio:** 
+    * RN06 - O chat de interação iniciará a conversa para geração do plano personalizado informando quais os dados que o mesmo precisa e ficará disponível para um bate-papo em linguagem natural.
+  * **Entidades:** Usuário Final, Chat GPT
+  * **Tipo de manipulação:** Ler, Criar
+
+* **UC-03: Validação do planejamento personalizado**
+  * **Tipo de interação:** Complexa e Simples (Um usuário interagindo através de interface gráfica e API Chat GPT)
+  * **Regras de negócio:**
+    * RN02 – O plano personalizado deve ser revisado por um profissional da saúde.
+  * **Entidades:** Profissional da saúde, Chat GPT, Plano personalizado
+  * **Tipo de manipulação:** Ler, Atualizar
+
+* **UC-04: Visualização do planejamento personalizado**
+  * **Tipo de interação:** Complexa (Um usuário interagindo através de interface gráfica)
+  * **Regras de negócio:**
+    * RN05 - O plano personalizado deve conter as seguintes páginas com seus respectivos atributos:
+      * Dados Pessoais : Nome, Idade, Sexo, Altura (cm), Peso atual (kg), Peso ideal (kg), IMC, Objetivo (ex: Emagrecer, ganhar massa), Nível de atividade física (ex: moderado, intenso), Tempo disponível por dia, Frequência semanal de treino, Preferência de horário, Restrição alimentar, Condições de saúde.
+      * Plano Alimentar: tabela com as seguintes colunas: Refeição, Horário, Alimento, Quantidade.
+      * Plano de Exercícios: tabela com as seguintes colunas: Dia, Grupo Muscular, Exercício, Série, Repetições, Carga (kg), Descanso (s), Duração (min).
+      * Progresso: tabela com as seguintes colunas: Data, Peso (kg), Medida Cintura (cm), Medida Braço (cm)
+  * **Entidades:** Plano personalizado, Usuário Final
+  * **Tipo de manipulação:** Atualizar
