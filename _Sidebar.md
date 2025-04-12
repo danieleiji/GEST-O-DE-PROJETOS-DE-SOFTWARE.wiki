@@ -8,7 +8,7 @@
 * [〖 Backlog de Produto 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Backlog-de-Produto) 
 * [〖 Estimativas 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Estimativa-baseada-em-PUC)
 * [〖 Analisar de riscos 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Analise-de-risco)
-* [〖 Quadro Kanban 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Quadro-Kanban)
+* [〖 Cronograma + Quadro Kanban 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Cronograma---Quadro-Kanban)
 
 ## Fase de Modelagem
 * [〖 Modelagem de Casos de Uso 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Modelagem-de-Casos-de-uso)
