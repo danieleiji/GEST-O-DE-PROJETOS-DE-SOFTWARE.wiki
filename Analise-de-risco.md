@@ -24,15 +24,13 @@ A tabela avalia a Probabilidade (Baixa, Média, Alta), o Impacto (Baixo, Médio,
 | :---- | :----------------------------------------------------------------- | :------------ | :------ | :---------- |
 | **P1** | Indisponibilidade/Demora dos profissionais da saúde para validação. | Média         | Alta    | **Alta**    |
 | **P2** | Falta de experiência da equipe com API ChatGPT ou similar.          | Média         | Média   | Média       |
-| **P3** | Baixa adesão/retenção de usuários ao aplicativo.                   | Alta          | Alta    | **Alta**    |
-| **J1** | Recursos financeiros insuficientes para completar desenvolvimento. | Baixa         | Alta    | Média       |
-| **J2** | Alteração nas legislações sobre uso de IA na saúde.                | Baixa         | Alta    | Média       |
-| **J3** | Aumento não controlado do escopo (Scope Creep).                    | Média         | Média   | Média       |
-| **T1** | Indisponibilidade ou instabilidade da API do ChatGPT.              | Média         | Alta    | **Alta**    |
-| **T2** | Incompatibilidade com dispositivos móveis diversos/antigos.        | Média         | Média   | Média       |
-| **T3** | Sobrecarga do servidor (alto tráfego ou requisições IA).           | Média         | Alta    | **Alta**    |
-
-*(Nota: A avaliação pode variar dependendo de informações mais detalhadas sobre o orçamento, a equipe e o mercado.)*
+| **P3** | Baixa adesão/retenção de usuários ao aplicativo.                    | Baixa          | Alta    | Média      |
+| **J1** | Recursos financeiros insuficientes para completar desenvolvimento.  | Baixa         | Alta    | Média       |
+| **J2** | Alteração nas legislações sobre uso de IA na saúde.                 | Baixa         | Alta    | Média       |
+| **J3** | Aumento não controlado do escopo (Scope Creep).                     | Média         | Média   | Média       |
+| **T1** | Indisponibilidade ou instabilidade da API do ChatGPT.               | Média         | Alta    | **Alta**    |
+| **T2** | Incompatibilidade com dispositivos móveis diversos/antigos.         | Média         | Média   | Média       |
+| **T3** | Sobrecarga do servidor (alto tráfego ou requisições IA).            | Média         | Alta    | **Alta**    |
 
 ### 3. Planos de Mitigação (Prevenção/Redução) e Contingência (Resposta)
 
