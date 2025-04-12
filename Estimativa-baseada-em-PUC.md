@@ -5,6 +5,14 @@
 | UC-03: Validação do planejamento personalizado |4|1|2|4|11|1|11|18|5,5|
 | UC-04: Visualização do planejamento personalizado |3|1|2|3|9|1|9|18|4,5|
 
+**Total PUC = 3 + 5 + 5,5 + 4,5 = 18** <br>
+**Esforço (horas) = 18 PUC * 20 horas = 360 horas** <br>
+**Dias Trabalhados = 360 horas / (4 pessoas * 8 horas/dia) = 11,25 dias ≈ 12 dias** <br>
+
+## Custo
+Custo total = 360 horas * R$70,00 = R$25.200,00
+
+
 ## Detalhamento dos casos de uso
 * **UC-01: Realizar login**
   * **Tipo de interação:** Complexa (Um usuário interagindo através de interface gráfica)
