@@ -6,7 +6,7 @@
 
 ## Planejamento de Projeto
 * [〖 Backlog de Produto 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Backlog-de-Produto) 
-* [〖 Prazo e Custos 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/PUC)
+* [〖 Prazo e Custos 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Estimativa-baseada-em-PUC)
 * [〖 Analisar de riscos 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Analise-de-risco)
 * [〖 Quadro Kanban 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Quadro-Kanban)
 
