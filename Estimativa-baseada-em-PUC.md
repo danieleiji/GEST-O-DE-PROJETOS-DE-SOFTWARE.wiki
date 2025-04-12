@@ -8,9 +8,10 @@
 **Total PUC = 3 + 5 + 5,5 + 4,5 = 18** <br>
 **Esforço (horas) = 18 PUC * 20 horas = 360 horas** <br>
 **Dias Trabalhados = 360 horas / (4 pessoas * 8 horas/dia) = 11,25 dias ≈ 12 dias** <br>
+**Dias Trabalhados + Riscos = 12 dias + 20% ≈ 15 dias** <br>
 
 ## Custo
-Custo total = 360 horas * R$70,00 = R$25.200,00
+Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
 
 
 ## Detalhamento dos casos de uso
