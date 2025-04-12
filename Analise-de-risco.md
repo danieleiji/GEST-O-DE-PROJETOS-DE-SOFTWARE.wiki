@@ -65,3 +65,86 @@ A seguir, são detalhadas as ações para os riscos de importância **Alta** e *
 | **T1** | Indisponibilidade ou instabilidade da API do ChatGPT.               | * Comunicar aos usuários sobre a instabilidade e o impacto nas funcionalidades. <br> * Utilizar uma API de backup ligada a uma outra IA |
 | **T2** | Incompatibilidade com dispositivos móveis diversos/antigos.         | * Priorizar a correção de bugs de compatibilidade com base no número de usuários afetados e na popularidade dos dispositivos. <br> * Oferecer canais de suporte para que usuários reportem problemas em dispositivos específicos. |
 | **T3** | Sobrecarga do servidor (alto tráfego ou requisições IA).            | * Implementar rate limiting (limitação de requisições por usuário/IP) para proteger a API e os recursos de IA. <br> * Comunicar aos usuários sobre possíveis lentidões ou instabilidades temporárias. <br> * Desativar temporariamente funcionalidades não essenciais e muito custosas em termos de recursos.|
+
+
+---
+---
+REVISAR
+---
+---
+
+---
+
+### Análise de Risco Revisada - FitAI
+
+### 1. Riscos Identificados
+
+Os riscos foram categorizados em Pessoas, Projeto e Tecnologia.
+
+*   **Pessoas:**
+    *   **P1:** Indisponibilidade ou demora dos profissionais da saúde para validação dos planos gerados pela IA.
+    *   **P2:** Falta de experiência aprofundada da equipe com a API específica do ChatGPT ou tecnologias de IA generativa similares.
+    *   **P3:** Baixa adesão, engajamento ou alta taxa de abandono (retenção) dos usuários finais ao aplicativo.
+*   **Projeto:**
+    *   **J1:** Recursos financeiros insuficientes para completar todas as fases do desenvolvimento, lançamento e operação inicial.
+    *   **J2:** Mudanças futuras em legislações ou regulamentações sobre o uso de IA na saúde ou proteção de dados.
+    *   **J3:** Aumento não controlado do escopo, impactando prazo e custo.
+*   **Tecnologia:**
+    *   **T1:** Indisponibilidade, instabilidade ou mudanças significativas na API do ChatGPT.
+    *   **T2:** Problemas de incompatibilidade ou performance em uma gama muito ampla de dispositivos móveis.
+    *   **T3:** Sobrecarga da infraestrutura devido a um número de usuários ou requisições à IA maior que o esperado.
+
+### 2. Tabela de Avaliação de Riscos
+
+| ID    | Risco                                                              | Probabilidade | Impacto | Importância |
+| :---- | :----------------------------------------------------------------- | :------------ | :------ | :---------- |
+| **P1** | Indisponibilidade/Demora dos profissionais da saúde para validação. | Média         | Alta    | **Alta**    |
+| **P2** | Falta de experiência da equipe com API ChatGPT ou similar.          | Média         | Média   | Média       |
+| **P3** | Baixa adesão/retenção de usuários ao aplicativo.                    | Baixa         | Alta    | Média       |
+| **J1** | Recursos financeiros insuficientes para completar desenvolvimento.  | Baixa         | Alta    | Média       |
+| **J2** | Alteração nas legislações sobre uso de IA na saúde.                 | Baixa         | Alta    | Média       |
+| **J3** | Aumento não controlado do escopo.                                   | Média         | Média   | Média       |
+| **T1** | Indisponibilidade ou instabilidade da API do ChatGPT.               | Média         | Alta    | **Alta**    |
+| **T2** | Incompatibilidade com dispositivos móveis diversos/antigos.         | Média         | Média   | Média       |
+| **T3** | Sobrecarga do servidor (alto tráfego ou requisições IA).            | Média         | Alta    | **Alta**    |
+
+### 3. Planos de Mitigação (Prevenção/Redução)
+
+As ações de mitigação visam reduzir a probabilidade ou o impacto inicial dos riscos.
+
+| Risco    | Ação de Mitigação (Reduzir Probabilidade/Impacto Inicial) |
+| :---- | :------------------------------------------------------------ |
+| **P1** | * Estabelecer acordos formais (SLAs) com profissionais de saúde para prazos de resposta. <br> * Criar um pool diversificado de validadores e implementar sistema de lembretes. |
+| **P2** | * Investir em treinamento específico da equipe na API do ChatGPT e IA. <br> * Realizar Provas de Conceito (PoCs) focadas na integração cedo. |
+| **P3** | * Realizar pesquisa e validação com usuários-alvo (antes/durante desenvolvimento). <br> * Focar na Experiência do Usuário (UX/UI) e realizar testes beta. <br> * Desenvolver plano de marketing claro sobre os benefícios. |
+| **J1** | * Monitorar custos rigorosamente. <br> * Buscar patrocínios ou verificar incentivos públicos. |
+| **J2** | * Consultar especialistas jurídicos (LGPD, Saúde/IA). <br> * Projetar sistema flexível a mudanças regulatórias e manter-se atualizado. |
+| **J3** | * Implementar processo formal de controle de mudanças. <br> * Comunicar claramente o impacto de novas solicitações e alinhar escopo regularmente. |
+| **T1** | * Monitorar status da API do ChatGPT continuamente. <br> * Implementar mecanismos de retry e caching (com cuidado). <br> * Projetar o app para lidar com falhas da API (mensagens informativas). |
+| **T2** | * Utilizar frameworks cross-platform maduros. <br> * Realizar testes abrangentes em diversos dispositivos/emuladores. <br> * Definir claramente os requisitos mínimos de sistema/dispositivo. |
+| **T3** | * Realizar testes de carga e estresse pré-lançamento. <br> * Otimizar código, consultas ao BD e implementar caching. <br> * Monitorar performance da infraestrutura continuamente. |
+
+### 4. Plano de Impacto (Riscos Altos)
+
+Descreve o principal impacto caso o risco se concretize, apesar das mitigações.
+
+| Risco    | Descrição do Risco                                                | Impacto Principal (Se o Risco Ocorrer) |
+| :---- | :----------------------------------------------------------------- | :------------------------------------- |
+| **P1** | Indisponibilidade/Demora dos profissionais da saúde para validação. | **Incapacidade de entregar planos validados no tempo esperado**, comprometendo a confiança do usuário, a proposta de valor central do FitAI e potencialmente levando à insatisfação e abandono. |
+| **T1** | Indisponibilidade ou instabilidade da API do ChatGPT.               | **Interrupção da funcionalidade principal de geração de planos personalizados**, tornando o aplicativo essencialmente não funcional para seu propósito primário e resultando em frustração massiva do usuário. |
+| **T3** | Sobrecarga do servidor (alto tráfego ou requisições IA).            | **Degradação severa da performance do aplicativo (lentidão, erros) ou sua indisponibilidade total**, afetando todos os usuários ativos, prejudicando a reputação do serviço e potencialmente causando perda de usuários. |
+
+### 5. Planos de Contingência (Riscos Médios)
+
+Ações a serem tomadas caso um risco de importância Média ocorra.
+
+| Risco    | Descrição do Risco                                          | Ação de Contingência Principal (Se o Risco Ocorrer) |
+| :---- | :---------------------------------------------------------- | :------------------------------------------------ |
+| **P2** | Falta de experiência da equipe com API ChatGPT ou similar.   | Alocar mais tempo no cronograma para as tarefas de integração com a IA ou buscar consultoria externa pontual. |
+| **P3** | Baixa adesão/retenção de usuários ao aplicativo.             | Intensificar a análise de feedback e métricas para implementar melhorias rápidas focadas nos pontos de atrito identificados. |
+| **J1** | Recursos financeiros insuficientes para completar desenvolvimento. | Reduzir o escopo do projeto para focar no MVP essencial ou buscar financiamento emergencial. |
+| **J2** | Alteração nas legislações sobre uso de IA na saúde.          | Ajustar funcionalidades e políticas de privacidade para garantir a conformidade, comunicando as mudanças necessárias aos usuários. |
+| **J3** | Aumento não controlado do escopo.                            | Congelar o escopo atual e reavaliar novas funcionalidades apenas para fases futuras, ou negociar formalmente aumento de prazo/custo. |
+| **T2** | Incompatibilidade com dispositivos móveis diversos/antigos.  | Priorizar correções com base no impacto (dispositivos mais populares afetados) e oferecer canais de suporte claros para reporte de problemas. |
+
+---
