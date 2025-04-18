@@ -1,5 +1,8 @@
-# 1.2 Diagrama de Casos de uso
+## Diagrama de Casos de uso
 ![Casos de Uso](https://github.com/user-attachments/assets/01d24d79-1eac-4f25-b58e-ba2e3042003a)
+
+
+## Especificação dos Casos de uso
 
 | Campo           | Valor                                                                                                                               |
 |-----------------|---------------------------------------------------------------------------------------------------------------------------------------|
