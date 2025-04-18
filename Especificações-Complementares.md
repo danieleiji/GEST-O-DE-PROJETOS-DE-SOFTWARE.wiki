@@ -18,3 +18,4 @@
 * RNF04 - O app deve estar disponível nos idiomas português, inglês e espanhol.
 * RNF05 - O aplicativo deve ser compatível com Android e iOS.
 * RNF06 - O aplicativo deve suportar pelo menos 1.000 usuários simultâneos sem degradação no desempenho.
+• RNF07 – O servidor deve suportar 800 requisições por minuto.
