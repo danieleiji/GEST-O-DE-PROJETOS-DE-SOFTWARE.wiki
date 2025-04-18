@@ -1,14 +1,54 @@
 # 1.2 Diagrama de Casos de uso
-![Casos de Uso (5)](https://github.com/user-attachments/assets/08cfebf2-a668-45c2-a13c-0e84e79fb455)
 ![Casos de Uso](https://github.com/user-attachments/assets/01d24d79-1eac-4f25-b58e-ba2e3042003a)
 
+| Campo           | Valor                                                                                                                               |
+|-----------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| Nome            | UC-01 Realizar Login                                                                                                                  |
+| Descrição       | Entrar na conta cadastrada no app FitAI, afim de usar suas funcionalidades.                                                          |
+| Ator            | Usuário Final                                                                                                                         |
+| Pré-condição    | O usuário deve estar cadastrado no sistema.                                                                                         |
+| Pós-condição    | O usuário é autenticado no sistema, possuindo o acesso à sua conta.                                                                  |
+| Fluxo principal | 1. O usuário pressiona o botão de login.<br>2. O sistema solicita os dados para o acesso (Nome, email, senha).<br>3. O usuário envia os dados para o acesso.<br>4. O sistema valida as informações.<br>5. O sistema informa que a conta foi criada com sucesso.<br>6. O sistema direciona o usuário para a tela inicial. |
+| Fluxo alternativo |
 
 
-## 1.2.1 Especificação dos casos de uso
-![image](https://github.com/user-attachments/assets/816b6a5d-c676-4488-a7f9-ff8986f8bb54)
+| Campo           | Valor                                                                                                                               |
+|-----------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| Nome            | UC-02 Enviar Dados Pessoais                                                                                                             |
+| Descrição       | Permite que o Usuário Final forneça suas informações pessoais, de saúde, preferências alimentares, nível de atividade física e objetivos. |
+| Ator            | Usuário Final                                                                                                                         |
+| Pré-condição    | O Usuário Final deve estar autenticado no sistema                                                                                         |
+| Pós-condição    | Os dados pessoais do Usuário Final são recebidos, validados e armazenados pelo sistema.                                              |
+| Fluxo principal | 1. Usuário acessa a funcionalidade de envio/atualização de dados.<br>2. Usuário preenche os dados solicitados.<br>3. Usuário confirma o envio.<br>4. Sistema valida os dados.<br>5. Sistema armazena os dados validados.<br>6. Sistema informa sucesso ao usuário. |
+| Fluxo alternativo |         
 
-![image](https://github.com/user-attachments/assets/b25541c3-399f-4dae-96e9-745da96c8c42)
 
-![image](https://github.com/user-attachments/assets/dabf31de-67d6-4f14-8b63-60981602ed4b)
+| Campo           | Valor                                                                                             |
+|-----------------|---------------------------------------------------------------------------------------------------|
+| Nome            | UC-03 Criação do planejamento personalizado                                                          |
+| Descrição       | O sistema utiliza os dados do usuário para gerar um plano personalizado por meio do Chat GPT.     |
+| Ator            | Chat GPT                                                                                         |
+| Pré-condição    | 1. Os dados pessoais do usuário foram coletados.<br>2. Integração com Chat GPT funcional.           |
+| Pós-condição    | Um plano personalizado foi gerado, armazenado e está pronto para validação                          |
+| Fluxo principal | 1. Sistema recupera os dados do usuário.<br>2. Sistema envia dados ao Chat GPT, solicitando o plano.<br>3. Sistema recebe e processa o plano gerado.<br>4. Sistema armazena o plano.<br>5. Plano pronto para validação |
+| Fluxo alternativo |          
 
-![image](https://github.com/user-attachments/assets/11aa4558-91f1-478f-9744-191d2c4e5501)
+| Campo             | Valor                                                                                                                               |
+|-------------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| Nome              | UC-04 Validação do planejamento personalizado                                                                                         |
+| Descrição         | Permite que um Profissional da Saúde revise o planejamento gerado para garantir segurança e adequação antes de liberar ao Usuário Final. |
+| Ator              | Profissional da Saúde                                                                                                                 |
+| Pré-condição      | 1. Um plano foi gerado e está pendente de validação<br>2. Profissional da Saúde está autenticado e tem permissão                    |
+| Pós-condição      | O plano é marcado como "Aprovado" (disponível ao usuário) ou "Rejeitado" (não disponível, com feedback).                             |
+| Fluxo principal   | 1. Profissional seleciona um plano pendente.<br>2. Sistema exibe o plano e dados do usuário.<br>3. Profissional analisa e decide aprovar.<br>4. Profissional confirma a aprovação.<br>5. Sistema marca plano como "Aprovado". |
+| Fluxo alternativo | Profissional analisa, rejeita o plano no sistema com feedback; Sistema marca plano como "Rejeitado".                                  |                                                                                       |                      
+
+| Campo           | Valor                                                                                                                            |
+|-----------------|----------------------------------------------------------------------------------------------------------------------------------|
+| Nome            | UC-05 Visualizar planejamento personalizado                                                                                        |
+| Descrição       | Permite que o Usuário Final visualize o planejamento personalizado gerado.                                                        |
+| Ator            | Usuário Final                                                                                                                    |
+| Pré-condição    | 1. Um plano foi gerado e está pronto para a visualização.                                                                      |
+| Pós-condição    |                                                                                                                                  |
+| Fluxo principal | 1. Usuário acessa a pagina de visualização do plano personalizado.<br>2. Sistema informa o plano.<br>3. Usuário visualiza o plano. |
+| Fluxo alternativo |                                                                                                                                  |                                                                                                                                                                                                                                               
