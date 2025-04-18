@@ -1,5 +1,7 @@
 # 1.2 Diagrama de Casos de uso
 ![Casos de Uso (5)](https://github.com/user-attachments/assets/08cfebf2-a668-45c2-a13c-0e84e79fb455)
+![Casos de Uso](https://github.com/user-attachments/assets/01d24d79-1eac-4f25-b58e-ba2e3042003a)
+
 
 
 ## 1.2.1 Especificação dos casos de uso
