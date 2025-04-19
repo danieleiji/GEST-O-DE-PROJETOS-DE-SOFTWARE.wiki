@@ -4,4 +4,4 @@
 
 
 # Quadro Kanban
-![Captura de tela 2025-04-19 041656](https://github.com/user-attachments/assets/453b47e6-4070-4025-af2a-0eb7fba57cb9)
+![Captura de tela 2025-04-19 041910](https://github.com/user-attachments/assets/0c900dd7-9420-4e2a-b399-8117e4f89810)
