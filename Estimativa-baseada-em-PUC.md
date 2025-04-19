@@ -34,7 +34,10 @@ Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
   * **Tipo de interação:** Complexa e Simples (Um usuário interagindo através de interface gráfica e API Chat GPT)
   * **Regras de negócio:**
      * RN03 – O histórico dos planos personalizados deve ficar armazenado por até 6 meses para serem utilizados como base para o Chat GPT.
-     * RN04 – O histórico dos planos personalizados gerados devem ficar disponíveis para a visualização do usuário final durante 6 meses.
+     * RN05 – O plano personalizado deve conter as seguintes páginas com seus respectivos atributos:
+      * **Dados Pessoais:** Nome, Idade, Sexo, Altura (cm), Peso atual (kg), Peso ideal (kg), IMC, Objetivo (ex: Emagrecer, ganhar massa), Nível de atividade física (ex: moderado, intenso), Tempo disponível por dia, Frequência semanal de treino, Preferência de horário, Restrição alimentar, Condições de saúde.
+      * **Plano Alimentar:** Tabela com as seguintes colunas: Refeição, Horário, Alimento, Quantidade.
+      * **Plano de Exercícios:** Tabela com as seguintes colunas: Dia, Grupo Muscular, Exercício, Série, Repetições, Carga (kg), Descanso (s), Duração (min).
   * **Entidades:** Dados Pessoais, Plano Personalizado
   * **Tipo de manipulação:** Ler, Criar
 
