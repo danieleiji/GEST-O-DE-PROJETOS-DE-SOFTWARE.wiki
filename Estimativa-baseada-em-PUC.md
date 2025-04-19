@@ -51,6 +51,5 @@ Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
       * **Dados Pessoais:** Nome, Idade, Sexo, Altura (cm), Peso atual (kg), Peso ideal (kg), IMC, Objetivo (ex: Emagrecer, ganhar massa), Nível de atividade física (ex: moderado, intenso), Tempo disponível por dia, Frequência semanal de treino, Preferência de horário, Restrição alimentar, Condições de saúde.
       * **Plano Alimentar:** Tabela com as seguintes colunas: Refeição, Horário, Alimento, Quantidade.
       * **Plano de Exercícios:** Tabela com as seguintes colunas: Dia, Grupo Muscular, Exercício, Série, Repetições, Carga (kg), Descanso (s), Duração (min).
-      * **Progresso:** Tabela com as seguintes colunas: Data, Peso (kg), Medida Cintura (cm), Medida Braço (cm)
   * **Entidades:** Usuário Final, Plano Personalizado
   * **Tipo de manipulação:** Atualizar
