@@ -69,16 +69,17 @@ A seguir, são detalhadas as ações para os riscos de importância **Alta** e *
 #### Contingência
 
 | Risco    | Descrição | Ação de Contingência |
-| :---- | :----------------------------------------------------------------- | :------------ |
-| **P1** | Indisponibilidade/Demora dos profissionais da saúde para validação. | * Comunicar proativamente aos usuários sobre possíveis atrasos na validação em períodos críticos. <br> * Implementar um sistema de "validação preliminar" automatizada com regras básicas, deixando claro ao usuário que a validação final profissional está pendente. |
-| **P2** | Falta de experiência da equipe com API ChatGPT ou similar. | * Alocar mais tempo no cronograma para as tarefas de integração com a IA. <br> * Contratar equipe terceira para avanço do projeto. |
-| **P3** | Baixa adesão/retenção de usuários ao aplicativo. | * Analisar métricas de uso e feedback de forma contínua para identificar pontos de atrito. <br> * Implementar rapidamente melhorias e novas funcionalidades com base no feedback dos usuários ativos. <br> * Criar programas de engajamento (gamificação, desafios, conteúdo exclusivo). |
-| **J1** | Recursos financeiros insuficientes para completar desenvolvimento. | * Buscar investimento adicional ou financiamento emergencial. <br> * Reduzir o escopo do projeto focando no Produto Mínimo Viável (MVP) essencial. <br> * Otimizar custos operacionais (infraestrutura, ferramentas). |
-| **J2** | Alteração nas legislações sobre uso de IA na saúde. | * Ajustar as funcionalidades e políticas de privacidade do aplicativo para garantir a conformidade. <br> * Se necessário, suspender temporariamente funcionalidades específicas até a adequação. |
-| **J3** | Aumento não controlado do escopo. | * Avaliar cada solicitação de mudança em relação aos objetivos do projeto e impacto no cronograma/orçamento. <br> * Priorizar a nova funcionalidade removendo outra de menor valor ou ajustar prazo/custo. <br> * Manter o foco no MVP se os recursos ficarem apertados. | 
-| **T1** | Indisponibilidade ou instabilidade da API do ChatGPT. | * Comunicar aos usuários sobre a instabilidade e o impacto nas funcionalidades. <br> * Utilizar uma API de backup ligada a uma outra IA. |
-| **T2** | Incompatibilidade com dispositivos móveis diversos/antigos. | * Priorizar a correção de bugs de compatibilidade com base no número de usuários afetados e na popularidade dos dispositivos. <br> * Oferecer canais de suporte para que usuários reportem problemas em dispositivos específicos. |
-| **T3** | Sobrecarga do servidor (alto tráfego ou requisições IA). | * Implementar rate limiting (limitação de requisições por usuário/IP) para proteger a API e os recursos de IA. <br> * Comunicar aos usuários sobre possíveis lentidões ou instabilidades temporárias. <br> * Desativar temporariamente funcionalidades não essenciais e muito custosas em termos de recursos. |
+| :---- | :------------------------------------------------------------ | :------------ |
+| **P1** | Indisponibilidade/Demora dos profissionais da saúde para validação. | * Implementar um sistema de "validação preliminar" automatizada com regras básicas, deixando claro ao usuário que a validação final profissional está pendente. |
+| **P2** | Falta de experiência da equipe com API ChatGPT ou similar. | * Contratar equipe terceira para avanço do projeto. |
+| **P3** | Baixa adesão/retenção de usuários ao aplicativo. | * Implementar melhorias com base no feedback dos usuários ativos. |
+| **J1** | Recursos financeiros insuficientes para completar desenvolvimento. | * Reduzir o escopo do projeto focando no Produto Mínimo Viável (MVP). |
+| **J2** | Alteração nas legislações sobre uso de IA na saúde. | * Ajustar as funcionalidades e políticas do app para garantir conformidade. |
+| **J3** | Aumento não controlado do escopo. | * Manter o foco no MVP se os recursos ficarem apertados. | 
+| **T1** | Indisponibilidade ou instabilidade da API do ChatGPT. | * Utilizar uma API de backup ligada a uma outra IA. |
+| **T2** | Incompatibilidade com dispositivos móveis diversos/antigos. | * Priorizar a correção de bugs com base na popularidade dos dispositivos afetados. |
+| **T3** | Sobrecarga do servidor (alto tráfego ou requisições IA). | * Implementar rate limiting (limitação de requisições por usuário/IP). |
+
 
 
 ---
