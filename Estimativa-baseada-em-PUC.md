@@ -30,16 +30,13 @@ Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
   * **Entidades:** Usuário Final, Dados Pessoais
   * **Tipo de manipulação:** Ler, Criar
 
-## UC-03: Criação do planejamento personalizado
-- **Tipo de interação:** Complexa e Simples (Um usuário interagindo através de interface gráfica e API Chat GPT)
-
-- **Regras de negócio:**
-  - **RN03** – A criação do plano personalizado deve considerar os dados pessoais informados pelo usuário e utilizar algoritmos baseados em inteligência artificial para gerar recomendações individualizadas.
-  - **RN04** – O histórico dos planos personalizados deve ficar armazenado por até 6 meses para serem utilizados como base para o Chat GPT.
-
-- **Entidades:** Dados Pessoais, Plano Personalizado
-
-- **Tipo de manipulação:** Ler, Criar
+* **UC-03: Criação do planejamento personalizado**
+  * **Tipo de interação:** Complexa e Simples (Um usuário interagindo através de interface gráfica e API Chat GPT)
+  * **Regras de negócio:**
+     *RN03** – A criação do plano personalizado deve considerar os dados pessoais informados pelo usuário e utilizar algoritmos baseados em inteligência artificial para gerar recomendações individualizadas.
+     *RN04** – O histórico dos planos personalizados deve ficar armazenado por até 6 meses para serem utilizados como base para o Chat GPT.
+  * **Entidades:** Dados Pessoais, Plano Personalizado
+  * **Tipo de manipulação:** Ler, Criar
 
 * **UC-04: Validação do planejamento personalizado**
   * **Tipo de interação:** Complexa e Simples (Um usuário interagindo através de interface gráfica e API Chat GPT)
