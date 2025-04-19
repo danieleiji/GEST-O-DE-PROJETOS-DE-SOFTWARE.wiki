@@ -1,6 +1,6 @@
 # Cronograma
-![image](https://github.com/user-attachments/assets/0ff2bdb3-f5fb-4cbd-8e63-1611898e05f4)
-![image](https://github.com/user-attachments/assets/2c9fc00f-8953-4807-a8c9-133f64c3a3ba)
+![Captura de tela 2025-04-19 040127](https://github.com/user-attachments/assets/c4cd1cc9-830a-437c-85a9-b678f89b2e42)
+![Captura de tela 2025-04-19 040319](https://github.com/user-attachments/assets/c365dfdc-0caa-479d-8ae1-20c5aeffff08)
 
 
 # Quadro Kanban
