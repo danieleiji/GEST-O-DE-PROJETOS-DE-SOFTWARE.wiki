@@ -7,7 +7,6 @@
   * Dados Pessoais : Nome, Idade, Sexo, Altura (cm), Peso atual (kg), Peso ideal (kg), IMC, Objetivo (ex: Emagrecer, ganhar massa), Nível de atividade física (ex: moderado, intenso), Tempo disponível por dia, Frequência semanal de treino, Preferência de horário, Restrição alimentar, Condições de saúde.
   * Plano Alimentar: tabela com as seguintes colunas: Refeição, Horário, Alimento, Quantidade.
   * Plano de Exercícios: tabela com as seguintes colunas: Dia, Grupo Muscular, Exercício, Série, Repetições, Carga (kg), Descanso (s), Duração (min).
-  * Progresso: tabela com as seguintes colunas: Data, Peso (kg), Medida Cintura (cm), Medida Braço (cm)
 
 * RN06 - O chat de interação iniciará a conversa para geração do plano personalizado informando quais os dados que o mesmo precisa e ficará disponível para um bate-papo em linguagem natural sobre os planos.
 
