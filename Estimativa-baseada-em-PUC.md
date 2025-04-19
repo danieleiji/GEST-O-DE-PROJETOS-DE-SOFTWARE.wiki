@@ -1,18 +1,18 @@
 | UC | Tipo de interação | Regras de negócio | Entidades | Tipo de manipulação | Total de PNAs | Coeficientes | PA | DA | PUC |
 |----|:-----------------:|:-----------------:|:---------:|:-------------------:|:-------------:|:------------:|:--:|:--:|:---:|
-| UC-01: Realizar login |3|1|1|3|6|1|6|18|3|
+| UC-01: Realizar login |3|1|1|3|8|1|8|18|4|
 | UC-02: Enviar dados pessoais |4|1|2|3|10|1|10|18|5|
-| UC-03: Criação do planejamento personalizado
+| UC-03: Criação do planejamento personalizado |1|2|2|3|8|1|8|18|4|
 | UC-04: Validação do planejamento personalizado |4|1|2|4|11|1|11|18|5,5|
-| UC-05: Visualização do planejamento personalizado |3|1|2|3|9|1|9|18|4,5|
+| UC-05: Visualização do planejamento personalizado |3|2|2|3|10|1|10|18|5|
 
-**Total PUC = 3 + 5 + 5,5 + 4,5 = 18** <br>
-**Esforço (horas) = 18 PUC * 20 horas = 360 horas** <br>
-**Dias Trabalhados = 360 horas / (4 pessoas * 8 horas/dia) = 11,25 dias ≈ 12 dias** <br>
-**Dias Trabalhados + Riscos = 12 dias + 20% ≈ 15 dias** <br>
+**Total PUC = 4 + 5 + 4 + 5,5 + 5 = 23,5** <br>
+**Esforço (horas) = 23,5 PUC * 20 horas = 470 horas** <br>
+**Dias Trabalhados = 470 horas / (4 pessoas * 8 horas/dia) = 14,68 dias ≈ 15 dias** <br>
+**Dias Trabalhados + Riscos = 15 dias + 20% = 18 dias** <br>
 
 ## Custo
-Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
+Custo total = 18 dias * 8 horas * 4 recursos * R$70,00 = R$40.320,00
 
 ## 📌 Detalhamento dos Casos de Uso
 
@@ -31,7 +31,7 @@ Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
   * **Tipo de manipulação:** Ler, Criar
 
 * **UC-03: Criação do planejamento personalizado**
-  * **Tipo de interação:** Complexa e Simples (Um usuário interagindo através de interface gráfica e API Chat GPT)
+  * **Tipo de interação:** Simples (API Chat GPT)
   * **Regras de negócio:**
      * RN03 – O histórico dos planos personalizados deve ficar armazenado por até 6 meses para serem utilizados como base para o Chat GPT.
      * RN05 – O plano personalizado deve conter as seguintes páginas com seus respectivos atributos:
