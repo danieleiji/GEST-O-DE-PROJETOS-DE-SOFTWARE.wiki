@@ -13,7 +13,7 @@
 ## Custo
 Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
 
-## 📌 Detalhamento dos casos de uso
+## 📌 Detalhamento dos Casos de Uso
 
 * **UC-01: Realizar login**
   * **Tipo de interação:** Complexa (Um usuário interagindo através de interface gráfica)
@@ -24,7 +24,7 @@ Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
 
 * **UC-02: Enviar dados pessoais**
   * **Tipo de interação:** Complexa e Simples (Um usuário interagindo através de interface gráfica e API Chat GPT)
-  * **Regras de negócio:** 
+  * **Regras de negócio:**
     * RN06 – O chat de interação iniciará a conversa para geração do plano personalizado informando quais os dados que o mesmo precisa e ficará disponível para um bate-papo em linguagem natural.
   * **Entidades:** Usuário Final, Dados Pessoais
   * **Tipo de manipulação:** Ler, Criar
@@ -34,6 +34,8 @@ Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
   * **Regras de negócio:**
     * RN03 – A criação do plano personalizado deve considerar os dados pessoais informados pelo usuário e utilizar algoritmos baseados em inteligência artificial para gerar recomendações individualizadas.
     * RN04 – O planejamento gerado deve incluir tanto um plano alimentar quanto um plano de exercícios, respeitando restrições e objetivos do usuário.
+    * RN03 – O histórico dos planos personalizados deve ficar armazenado por até 6 meses para serem utilizados como base para o Chat GPT.
+    * RN04 – O histórico dos planos personalizados gerados deve ficar disponível para a visualização do usuário final durante 6 meses.
   * **Entidades:** Dados Pessoais, Plano Personalizado
   * **Tipo de manipulação:** Ler, Criar
 
@@ -51,5 +53,8 @@ Custo total = 15 dias * 8 horas * 4 recursos * R$70,00 = R$33.600,00
       * **Dados Pessoais:** Nome, Idade, Sexo, Altura (cm), Peso atual (kg), Peso ideal (kg), IMC, Objetivo (ex: Emagrecer, ganhar massa), Nível de atividade física (ex: moderado, intenso), Tempo disponível por dia, Frequência semanal de treino, Preferência de horário, Restrição alimentar, Condições de saúde.
       * **Plano Alimentar:** Tabela com as seguintes colunas: Refeição, Horário, Alimento, Quantidade.
       * **Plano de Exercícios:** Tabela com as seguintes colunas: Dia, Grupo Muscular, Exercício, Série, Repetições, Carga (kg), Descanso (s), Duração (min).
+      * **Progresso:** Tabela com as seguintes colunas: Data, Peso (kg), Medida Cintura (cm), Medida Braço (cm).
+    * RN04 – O histórico dos planos deve estar disponível para o usuário final por até 6 meses.
   * **Entidades:** Usuário Final, Plano Personalizado
   * **Tipo de manipulação:** Atualizar
+
