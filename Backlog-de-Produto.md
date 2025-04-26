@@ -22,6 +22,7 @@
 | H4 | Gerar Plano Personalizado (IA)  | **Muito Alta** |
 | H6 | Visualizar Plano Aprovado       | **Muito Alta** |
 | H5 | Validar Plano Personalizado     | **Alta**      |
+| H6 | Visualizar Plano Personalizado     | **Alta**      |
 
 **3. Critérios de Aceite Essenciais (Exemplos):**
 *  **H1 (Cadastro):** 
