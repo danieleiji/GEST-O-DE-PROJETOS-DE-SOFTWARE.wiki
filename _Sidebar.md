@@ -1,6 +1,6 @@
 # FitAI
 
-## Modelo de negócio
+## Iniciação de projeto
 * [〖 Home 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki) 
 * [〖 CANVAS de Projeto 〗](https://github.com/danieleiji/GEST-O-DE-PROJETOS-DE-SOFTWARE/wiki/Modelo-Canvas)
 
